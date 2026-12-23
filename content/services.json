@@ -1,0 +1,113 @@
+[
+  {
+    "id": "web-design",
+    "number": "01",
+    "title": "Web Design & Development",
+    "short": "Corporate and business websites designed around your customers and built to perform.",
+    "icon": "web",
+    "intro": "Your website is often the first serious impression a business makes. We design and build sites that are clear, fast and credible, so visitors understand what you do and know how to take the next step.",
+    "importance": "A professional digital presence builds trust before a conversation even starts. Good user experience, sound structure and reliable performance help visitors find what they need, on any device.",
+    "offerings": [
+      "Website design and development",
+      "Corporate websites",
+      "Business websites",
+      "Landing pages",
+      "Website redesign",
+      "Responsive website development",
+      "Website maintenance and technical support"
+    ]
+  },
+  {
+    "id": "ecommerce",
+    "number": "02",
+    "title": "E-commerce Solutions",
+    "short": "Online stores that make it simple to browse, trust and buy.",
+    "icon": "store",
+    "intro": "We help businesses establish a new online store or improve an existing one, with a focus on a clear catalogue, a smooth path to purchase and a store that is practical to manage day to day.",
+    "importance": "Selling online is about more than listing products. Structure, product presentation and checkout experience all influence whether a visitor becomes a customer.",
+    "offerings": [
+      "E-commerce website development",
+      "Shopify store development",
+      "Online store design",
+      "Product catalogue setup",
+      "Shopping experience optimisation",
+      "E-commerce maintenance and support"
+    ]
+  },
+  {
+    "id": "seo",
+    "number": "03",
+    "title": "SEO & AI Search Optimisation",
+    "short": "Be easier to find in traditional search and in emerging AI-powered search experiences.",
+    "icon": "search",
+    "intro": "Search is changing. People still use search engines, and increasingly they ask AI assistants and answer engines. We work on the fundamentals that help your business be understood, found and cited.",
+    "importance": "Clear structure, useful content and sound technical foundations help search systems understand a business. Results depend on many factors outside anyone's control, so we do not promise guaranteed rankings or guaranteed placement in AI-generated answers. We focus on sound practice and honest reporting.",
+    "offerings": [
+      "Search Engine Optimisation (SEO)",
+      "Technical SEO",
+      "On-page SEO",
+      "Off-page SEO",
+      "Local SEO",
+      "Content optimisation",
+      "AI Search Optimisation",
+      "Answer Engine Optimisation (AEO)",
+      "Generative Engine Optimisation (GEO)",
+      "Search visibility reporting"
+    ]
+  },
+  {
+    "id": "software",
+    "number": "04",
+    "title": "App & Software Development",
+    "short": "Web apps, mobile apps and custom tools shaped around how your business works.",
+    "icon": "code",
+    "intro": "When off-the-shelf tools do not fit, we design and build software that does. From internal dashboards to customer-facing platforms, we start with the problem and work towards the simplest solution that solves it well.",
+    "importance": "Good software removes friction. Thoughtful interface design and maintainable engineering keep a product useful as the business around it changes.",
+    "offerings": [
+      "Mobile application development",
+      "Web application development",
+      "Custom software development",
+      "Business dashboards",
+      "Digital platforms",
+      "UI/UX design",
+      "Software improvement and maintenance"
+    ]
+  },
+  {
+    "id": "marketing",
+    "number": "05",
+    "title": "Digital Marketing & Advertising",
+    "short": "Strategy, content and paid campaigns that connect your business with the right audience.",
+    "icon": "megaphone",
+    "intro": "We plan and manage marketing that supports real business goals: consistent social presence, well-targeted advertising and regular reporting so you can see what is happening.",
+    "importance": "Marketing works best when it is planned, measured and refined. We set clear objectives, test sensibly and report in plain language.",
+    "offerings": [
+      "Social media management",
+      "Social media content strategy",
+      "Social media advertising",
+      "Google Ads management",
+      "Advertising across supported social media platforms",
+      "Campaign optimisation",
+      "Marketing strategy",
+      "Performance reporting"
+    ],
+    "note": "Advertising spend is separate from ORVEXA's management fees. Your ad budget is paid directly to the advertising platform; our fee covers strategy, setup, management and reporting."
+  },
+  {
+    "id": "visibility",
+    "number": "06",
+    "title": "Business Visibility & Online Presence",
+    "short": "A consistent, accurate and discoverable presence wherever customers look for you.",
+    "icon": "pin",
+    "intro": "Customers check several places before they get in touch. We help make sure your business information is accurate, consistent and easy to find across the platforms that matter.",
+    "importance": "Inconsistent or incomplete business information costs trust and enquiries. A tidy, maintained online presence makes it easier for customers to find and contact you.",
+    "offerings": [
+      "Google Business Profile creation and setup, subject to eligibility",
+      "Business profile optimisation",
+      "Local search visibility",
+      "Business information management",
+      "Online presence improvement"
+    ],
+    "note": "Google Business Profile eligibility is decided by Google and depends on the business, for example whether it serves customers in person or at a physical location. Not every online-only business qualifies. We will check eligibility with you before any setup work."
+  }
+]

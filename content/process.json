@@ -1,0 +1,50 @@
+[
+  {
+    "id": "discovery",
+    "number": "01",
+    "title": "Discovery & Strategy",
+    "short": "Understanding your business, goals and audience.",
+    "body": "Every project begins with listening. We learn how your business works, who you serve, what you want to achieve and what is getting in the way. Together we define clear objectives and agree what success looks like.",
+    "points": ["Goals, audience and constraints", "Review of your current digital presence", "Scope, priorities and success measures", "A written summary for you to confirm"]
+  },
+  {
+    "id": "research",
+    "number": "02",
+    "title": "Research & Planning",
+    "short": "Turning insight into a clear plan.",
+    "body": "We look at your market, your competitors and your customers' behaviour, then turn what we learn into a practical plan: structure, content, features, technology choices and a realistic timeline.",
+    "points": ["Market and competitor review", "Site map or product structure", "Technology and platform recommendation", "Timeline and responsibilities"]
+  },
+  {
+    "id": "design-dev",
+    "number": "03",
+    "title": "Design & Development",
+    "short": "Designing it well, then building it properly.",
+    "body": "We design the experience first, share it for your feedback, then build it with clean, maintainable code or on the platform best suited to the project. You see progress at agreed checkpoints rather than only at the end.",
+    "points": ["Visual direction and interface design", "Review rounds at agreed checkpoints", "Responsive, accessible build", "Content and asset integration"]
+  },
+  {
+    "id": "testing",
+    "number": "04",
+    "title": "Testing & Quality Assurance",
+    "short": "Checking everything before anyone else sees it.",
+    "body": "Before launch we test across devices and browsers, check forms and key journeys, review performance and accessibility basics, and fix what we find. Quality is checked, not assumed.",
+    "points": ["Cross-device and cross-browser checks", "Forms, links and key user journeys", "Performance and accessibility review", "Your final review and sign-off"]
+  },
+  {
+    "id": "launch",
+    "number": "05",
+    "title": "Launch & Delivery",
+    "short": "A planned, careful go-live.",
+    "body": "We plan the launch with you: domain and hosting, final checks, go-live and a post-launch review. You receive the access, documentation and handover you need to own what we built.",
+    "points": ["Launch checklist and go-live", "Domain, hosting and analytics setup", "Handover and documentation", "Post-launch review"]
+  },
+  {
+    "id": "support",
+    "number": "06",
+    "title": "Ongoing Support",
+    "short": "Your project keeps working as your business grows.",
+    "body": "A launch is a starting point. We offer maintenance, technical support and continued improvement so your digital presence stays secure, current and effective. Support arrangements are agreed per project.",
+    "points": ["Maintenance and technical support", "Updates and improvements", "Reporting where relevant", "A named point of contact"]
+  }
+]

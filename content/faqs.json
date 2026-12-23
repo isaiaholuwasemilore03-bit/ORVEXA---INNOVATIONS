@@ -1,0 +1,24 @@
+{
+  "services": [
+    { "q": "Do you only build websites?", "a": "No. Websites are one part of what we do. ORVEXA also works on e-commerce, search visibility, custom software and apps, digital marketing and online presence." },
+    { "q": "Can you work on a website I already have?", "a": "Yes. We can redesign, improve, maintain or migrate an existing website. We start by reviewing what you have so recommendations are based on facts." },
+    { "q": "Which platforms do you use?", "a": "We deliver projects on platforms such as Wix, Shopify, WordPress, HubSpot and Squarespace where they are the right fit, and we build custom solutions where they are not. We recommend what suits your goals, budget and team." },
+    { "q": "Do you guarantee search rankings?", "a": "No, and be cautious of anyone who does. Search engines and AI assistants make their own decisions. We focus on sound technical and content foundations and report honestly on what changes." },
+    { "q": "Is advertising spend included in your fees?", "a": "No. Advertising spend is paid to the platform (for example Google or Meta) and is separate from ORVEXA's management fees." },
+    { "q": "How is a project priced?", "a": "Pricing depends on scope. After an initial conversation we provide a written proposal so you know what is included before you commit." }
+  ],
+  "process": [
+    { "q": "How long does a typical project take?", "a": "It depends on scope. A focused landing page is very different from a custom platform. We give you a realistic timeline in the proposal and tell you early if anything changes." },
+    { "q": "How often will I hear from you?", "a": "You will have a named contact and agreed checkpoints throughout. We would rather over-communicate than leave you guessing." },
+    { "q": "What do you need from me?", "a": "Clear goals, access to the right people, and timely feedback. Content, brand assets and access to existing accounts are usually needed too. We tell you exactly what and when." },
+    { "q": "Can I request changes during the project?", "a": "Yes. Review rounds are built into the process. Larger changes to scope are discussed with you first so timeline and cost stay transparent." },
+    { "q": "Do I own the finished work?", "a": "Ownership, licences and handover are set out in the written agreement for each project." },
+    { "q": "What happens after launch?", "a": "We review the launch with you and, if you wish, continue with maintenance and support under an arrangement agreed per project." }
+  ],
+  "contact": [
+    { "q": "How soon will I get a reply?", "a": "Once enquiry delivery is configured, we aim to reply to project enquiries promptly. Please include your preferred contact method." },
+    { "q": "Do I need a fixed budget before getting in touch?", "a": "No. The budget field is optional. A rough range helps us suggest realistic options, but you are welcome to discuss it first." },
+    { "q": "Do you work with clients internationally?", "a": "ORVEXA is built for international clients and works remotely, with communication arranged around your time zone where possible." },
+    { "q": "Is my information kept private?", "a": "Details you send are used to respond to your enquiry. See our Privacy Policy for how information is handled." }
+  ]
+}

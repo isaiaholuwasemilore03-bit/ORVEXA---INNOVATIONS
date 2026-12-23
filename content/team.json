@@ -1,0 +1,10 @@
+{
+  "_help": "Team slots. Fill in name, bio and photo, then set \"placeholder\": false. 'relationship' must be 'employee' or 'collaborator' so visitors can tell them apart. Only add real people, with their consent. Photos go in src/assets/images/team/.",
+  "members": [
+    { "role": "Founder & CEO", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
+    { "role": "Technical Lead", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
+    { "role": "UI/UX Designer", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
+    { "role": "Frontend Developer", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
+    { "role": "Growth & Client Relations", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_help": "Central site configuration. Edit values here, then redeploy. Any value that is empty or starts with '[' is treated as 'not set yet' and is shown as a clearly marked placeholder (never as a live link).",
+  "name": "ORVEXA INNOVATIONS",
+  "shortName": "ORVEXA",
+  "slogan": "Building What's Next.",
+  "description": "ORVEXA INNOVATIONS is a digital innovation, technology and business growth company helping businesses evolve, innovate and grow.",
+  "legalName": "[OFFICIAL_BUSINESS_NAME_TO_BE_CONFIRMED]",
+  "siteUrl": "",
+  "indexing": false,
+  "locale": "en_GB",
+  "contact": {
+    "email": "[BUSINESS_EMAIL_TO_BE_ADDED]",
+    "phone": "[PHONE_NUMBER_TO_BE_ADDED]",
+    "whatsapp": "[WHATSAPP_NUMBER_TO_BE_ADDED]",
+    "whatsappLink": "",
+    "address": "",
+    "workingModel": "ORVEXA works with clients remotely. A physical office address will only be published if and when one exists.",
+    "hours": "[BUSINESS_HOURS_TO_BE_ADDED]"
+  },
+  "social": {
+    "facebook": "[FACEBOOK_URL_TO_BE_ADDED]",
+    "instagram": "[INSTAGRAM_URL_TO_BE_ADDED]",
+    "linkedin": "[LINKEDIN_URL_TO_BE_ADDED]",
+    "youtube": "",
+    "tiktok": ""
+  },
+  "analytics": {
+    "googleSearchConsoleVerification": "",
+    "googleAnalyticsId": ""
+  },
+  "announcements": [
+    "Building What's Next.",
+    "Digital solutions for ambitious businesses.",
+    "Web design · Software · E-commerce · Digital growth.",
+    "Have a project in mind? Let's build something exceptional."
+  ],
+  "showSampleContentNotice": true
+}

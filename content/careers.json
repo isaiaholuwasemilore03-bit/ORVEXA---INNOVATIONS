@@ -1,0 +1,18 @@
+{
+  "_help": "Add open vacancies to 'roles'. Leave the array empty when there are none and the page shows an honest 'no current vacancies' message. Each role: slug, title, type (e.g. Full-time, Contract), location (e.g. Remote), summary, responsibilities[], requirements[], applyEmail (optional).",
+  "roles": [],
+  "values": [
+    { "title": "Curiosity", "text": "We ask why before we ask how, and keep learning as technology moves." },
+    { "title": "Craft", "text": "We care about the details that people notice, and the ones they only feel." },
+    { "title": "Clarity", "text": "Plain language, honest timelines and no jargon for its own sake." },
+    { "title": "Ownership", "text": "We follow work through to a result we would be proud to put our name to." }
+  ],
+  "qualities": [
+    "Strong craft in your discipline: design, engineering, marketing or client work",
+    "Clear written and spoken communication",
+    "Comfort working remotely and across time zones",
+    "Curiosity about new tools, including AI-assisted ways of working",
+    "Reliability: you do what you say you will do",
+    "Care for the people on the other side of the screen"
+  ]
+}

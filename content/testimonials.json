@@ -1,0 +1,8 @@
+{
+  "_help": "Add only genuine, client-approved reviews. Set \"sample\": false on real entries. While any entry has \"sample\": true it is shown with a visible SAMPLE label. Delete the sample entries before launch.",
+  "items": [
+    { "sample": true, "quote": "Sample testimonial layout. A genuine, client-approved review will appear here once supplied.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" },
+    { "sample": true, "quote": "Sample testimonial layout. Replace with real feedback from a client who has agreed to be quoted.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" },
+    { "sample": true, "quote": "Sample testimonial layout. Names, roles and companies are placeholders and do not refer to real people.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" }
+  ]
+}
