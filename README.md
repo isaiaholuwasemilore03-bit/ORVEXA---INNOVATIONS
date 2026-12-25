@@ -270,3 +270,6 @@ Run in headless Chrome against the production build served with the Vercel heade
 **Not tested here (you need to check):** actual email delivery (needs your Resend key), Safari/Firefox, real-device phones, Vercel deployment itself, and Lighthouse scores. The rate limiter is best-effort per server instance; add Vercel's firewall/rate limiting or a service like Upstash for stronger protection.
 
 Honest limits: legal pages are drafts, the team/testimonial/portfolio content is placeholder by design, and no founder story or company history has been written, because none was supplied.
+
+Website deployment update
+
