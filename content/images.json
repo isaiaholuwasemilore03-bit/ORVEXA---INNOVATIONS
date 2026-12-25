@@ -1,11 +1,35 @@
 {
   "_help": "Editable image slots. To use a photograph, save it in src/assets/images/ and set \"src\" to its file name (for example \"about-story.jpg\"), then write an honest, descriptive \"alt\". Run `npm run optimize-images` to generate responsive WebP versions. While \"src\" is empty, an on-brand placeholder is shown. Never present stock photos as ORVEXA's real office or team.",
   "slots": {
-    "home-intro": { "src": "", "alt": "", "placeholderAlt": "Placeholder for a home page image" },
-    "about-story": { "src": "", "alt": "", "placeholderAlt": "Placeholder for an About page image" },
-    "services-approach": { "src": "", "alt": "", "placeholderAlt": "Placeholder for a Services page image" },
-    "process-collaboration": { "src": "", "alt": "", "placeholderAlt": "Placeholder for a Process page image" },
-    "careers-culture": { "src": "", "alt": "", "placeholderAlt": "Placeholder for a Careers page image" },
-    "contact-side": { "src": "", "alt": "", "placeholderAlt": "Placeholder for a Contact page image" }
+    "home-intro": {
+      "src": "art/home-intro.webp",
+      "alt": "Laptop and phone displaying website screens from the portfolio",
+      "placeholderAlt": "Placeholder for a home page image"
+    },
+    "about-story": {
+      "src": "art/architecture.webp",
+      "alt": "Abstract architectural composition lit in gold",
+      "placeholderAlt": "Placeholder for an About page image"
+    },
+    "services-approach": {
+      "src": "art/process.webp",
+      "alt": "Illustration of connected project stages",
+      "placeholderAlt": "Placeholder for a Services page image"
+    },
+    "process-collaboration": {
+      "src": "art/process.webp",
+      "alt": "Illustration of connected project stages",
+      "placeholderAlt": "Placeholder for a Process page image"
+    },
+    "careers-culture": {
+      "src": "art/architecture.webp",
+      "alt": "Abstract architectural composition lit in gold",
+      "placeholderAlt": "Placeholder for a Careers page image"
+    },
+    "contact-side": {
+      "src": "art/visibility.webp",
+      "alt": "Illustration of location markers on a map",
+      "placeholderAlt": "Placeholder for a Contact page image"
+    }
   }
 }

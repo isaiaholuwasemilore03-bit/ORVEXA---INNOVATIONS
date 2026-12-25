@@ -29,7 +29,6 @@ ${pageHero({
       <p class="lead" style="color:var(--ink)">Many businesses have ambition and a clear idea of where they want to go. What they often lack is a dependable partner who can connect the right technology, design and strategy.</p>
       <p>ORVEXA exists to be that partner. We bring together web design and development, e-commerce, search visibility, software, digital marketing and online presence, so that businesses do not have to coordinate several providers to move forward.</p>
       <p>Our name and our slogan, <em>Building What’s Next</em>, describe the work: helping businesses take the next step, whether that is a first website, a better store, a new product or a stronger presence online.</p>
-      <p class="muted" style="font-size:.95rem">A fuller founder story, with dates and milestones, will be added here once it is confirmed. We will not publish claims we cannot stand behind.</p>
       <div style="margin-top:2.5rem">${slot(images, "about-story", { ratio: "16 / 9", sizes: "(min-width: 900px) 55vw, 100vw" })}</div>
     </div>
   </div>
@@ -59,21 +58,7 @@ ${pageHero({
   </div>
 </section>
 
-<section class="section on-dark" aria-labelledby="lead-title">
-  <div class="container">
-    <div class="split">
-      <div class="reveal"><span class="eyebrow">Leadership</span><h2 class="h2" id="lead-title">Leadership with a hands-on approach.</h2></div>
-      <div class="reveal"><p class="lead">ORVEXA is led by people who stay close to the work. Leadership profiles will appear here once they are confirmed, with each person described accurately, in their own words, and with their consent.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section on-graphite" id="team" aria-labelledby="team-title">
-  <div class="container">
-    <div class="section-head reveal"><span class="eyebrow">Team</span><h2 class="h2" id="team-title">The team.</h2></div>
-    ${teamPreview(ctx)}
-  </div>
-</section>
+${ctx.team.members.some((m) => !m.placeholder) ? `<section class="section on-graphite" id="team" aria-labelledby="team-title"><div class="container"><div class="section-head"><span class="eyebrow">Team</span><h2 class="h2" id="team-title">The team.</h2></div>${teamPreview(ctx)}</div></section>` : ""}
 
 <section class="section on-light" aria-labelledby="why-title">
   <div class="container split">

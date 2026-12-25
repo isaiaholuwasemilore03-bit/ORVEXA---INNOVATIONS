@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { ROOT, readJSON, esc, isSet } from "./lib/util.mjs";
-import { announceBar, header, footer } from "./lib/ui.mjs";
+import { header, footer } from "./lib/ui.mjs";
 import home from "./pages/home.mjs";
 import about from "./pages/about.mjs";
 import services from "./pages/services.mjs";
@@ -89,7 +89,7 @@ function layout(page) {
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
 <meta name="robots" content="${robots}">
-<meta name="theme-color" content="#0a0a0b">
+<meta name="theme-color" content="#080809">
 <link rel="canonical" href="${esc(canonical)}">
 ${gsc ? `<meta name="google-site-verification" content="${esc(gsc)}">\n` : ""}<meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(site.name)}">
@@ -113,7 +113,6 @@ ${ga ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(ga)
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-${announceBar(site)}
 ${header(site, page.current)}
 <main id="main">
 ${page.body}

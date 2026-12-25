@@ -2,19 +2,13 @@ import { esc, isSet } from "../lib/util.mjs";
 import { xMark, projectArt } from "../lib/art.mjs";
 import { pageHero, cta, projectTile, pictureTag, arrow } from "../lib/ui.mjs";
 
-const PATTERN = [
-  { span: "w-7", ratio: "" }, { span: "w-5", ratio: "tall" },
-  { span: "w-4", ratio: "" }, { span: "w-4", ratio: "" }, { span: "w-4", ratio: "" },
-  { span: "w-5", ratio: "" }, { span: "w-7", ratio: "" },
-  { span: "w-6", ratio: "" }, { span: "w-6", ratio: "" },
-  { span: "w-12", ratio: "wide" },
-];
+const PATTERN = [{ span: "w-6", ratio: "" }];
 
 export default function portfolio(ctx) {
   const { site, portfolio: pf } = ctx;
   const all = pf.projects;
   const featured = all.filter((p) => p.featured).slice(0, 3);
-  const fSpans = [{ span: "w-8", ratio: "wide" }, { span: "w-4", ratio: "tall" }, { span: "w-12", ratio: "wide" }];
+  const fSpans = [{ span: "w-12 lead-tile" }, { span: "w-6" }, { span: "w-6" }];
   const fTiles = featured.map((p, i) => projectTile(p, all.indexOf(p), { ...fSpans[i], anchor: false })).join("");
   const gallery = all.map((p, i) => projectTile(p, i, PATTERN[i % PATTERN.length])).join("");
   const cats = [...new Set([...pf.categories, ...all.map((p) => p.category)])];
@@ -23,19 +17,9 @@ export default function portfolio(ctx) {
 ${pageHero({
   eyebrow: "Portfolio",
   title: "Selected work, <span class=\"silver\">shown honestly.</span>",
-  lead: "A growing collection of projects. Every entry here will be a real project with its own link or case study.",
+  lead: "Website projects across technology, healthcare, professional services, property, hospitality and more.",
   mark: xMark(),
 })}
-
-<section class="section on-light" aria-labelledby="intro-title">
-  <div class="container split even">
-    <div class="reveal"><span class="eyebrow">Introduction</span><h2 class="h2" id="intro-title">Ten project slots, ready for real work.</h2></div>
-    <div class="reveal">
-      <p class="lead">This gallery is structured for ten professional projects, with room to add more. Each project can link to its live website or to a dedicated case study.</p>
-      ${site.showSampleContentNotice ? `<p class="sample-notice">The ten entries below are placeholders. They are not real clients or completed commercial projects. Titles, links, images and details will be added as genuine projects are supplied.</p>` : ""}
-    </div>
-  </div>
-</section>
 
 <section class="section on-dark" aria-labelledby="feat-title">
   <div class="container">
@@ -54,14 +38,6 @@ ${pageHero({
     <p class="sr-only" role="status" aria-live="polite" data-filter-live></p>
     <div class="work-grid">${gallery}</div>
     <p class="filter-empty" data-filter-empty hidden>No projects in this category yet.</p>
-  </div>
-</section>
-
-<section class="section on-paper" aria-labelledby="how-title">
-  <div class="container split even">
-    <div class="reveal"><span class="eyebrow">Case studies &amp; links</span><h2 class="h2" id="how-title">What happens when you select a project.</h2></div>
-    <div class="reveal"><p>Each project can open its live website in a new tab, or a dedicated case-study page on this site, depending on what has been supplied for it.</p>
-      <p class="muted">Projects without supplied details are shown as placeholders and are not clickable, so no visitor is sent to a dead end.</p></div>
   </div>
 </section>
 

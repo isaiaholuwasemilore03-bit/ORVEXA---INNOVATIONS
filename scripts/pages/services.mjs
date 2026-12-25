@@ -6,6 +6,7 @@ export default function services(ctx) {
   const { site, services: list, faqs, images } = ctx;
   const blocks = list.map((s) => `
   <article class="service-block reveal" id="${s.id}" aria-labelledby="${s.id}-h">
+    <img class="service-pic" src="/assets/images/art/${s.id}.webp" alt="" width="1200" height="900" loading="lazy" decoding="async">
     <div>
       <div class="num">${serviceIcons[s.icon]}<span>SERVICE ${s.number}</span></div>
       <h2 class="h2" id="${s.id}-h">${esc(s.title)}</h2>

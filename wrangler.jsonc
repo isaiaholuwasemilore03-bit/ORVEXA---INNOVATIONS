@@ -1,6 +1,7 @@
 {
-  // Cloudflare "Workers & Pages" deployment. The name must match your project name in the Cloudflare dashboard.
-  "name": "orvexainnovations2",
+  // Cloudflare Workers with static assets. Keep this name aligned with the
+  // existing Cloudflare project so deployments update the current site.
+  "name": "jolly-sea-ad94",
   "main": "worker/index.js",
   "compatibility_date": "2025-01-01",
   "build": { "command": "npm run build" },

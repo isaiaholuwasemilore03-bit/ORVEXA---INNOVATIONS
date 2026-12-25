@@ -1,8 +1,45 @@
 {
   "_help": "Add only genuine, client-approved reviews. Set \"sample\": false on real entries. While any entry has \"sample\": true it is shown with a visible SAMPLE label. Delete the sample entries before launch.",
   "items": [
-    { "sample": true, "quote": "Sample testimonial layout. A genuine, client-approved review will appear here once supplied.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" },
-    { "sample": true, "quote": "Sample testimonial layout. Replace with real feedback from a client who has agreed to be quoted.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" },
-    { "sample": true, "quote": "Sample testimonial layout. Names, roles and companies are placeholders and do not refer to real people.", "name": "Client Name", "role": "Client Role", "company": "Company Name", "project": "Related project", "photo": "", "logo": "" }
+    {
+      "sample": false,
+      "quote": "Working with ORVEXA INNOVATIONS was a great experience. Their team understood our vision and transformed it into a professional, modern, and visually appealing website. We particularly appreciated their attention to detail, creativity, and commitment to delivering quality work. We are very pleased with the final design and would recommend ORVEXA INNOVATIONS to businesses looking to improve their online presence.",
+      "name": "Christian Forstner",
+      "role": "Client",
+      "company": "EDEN Derma",
+      "project": "EDEN Derma website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "ORVEXA INNOVATIONS did an excellent job designing our website. They created a professional online platform that reflects our business identity and makes it easier for visitors to understand our services. Communication throughout the process was smooth, and the final result exceeded our expectations. We are very happy with their work!",
+      "name": "Jeff Lamoureaux",
+      "role": "Client",
+      "company": "CIXE Investigations",
+      "project": "CIXE Investigations website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "We are delighted with the website design delivered by ORVEXA INNOVATIONS. Their creativity, professionalism, and understanding of our business needs made the entire experience enjoyable. The website has a clean, modern appearance and presents our services beautifully. We appreciate their dedication and would gladly recommend their website design services.",
+      "name": "Linda Miller",
+      "role": "Client",
+      "company": "Audient Group",
+      "project": "Audient Group website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "ORVEXA INNOVATIONS provided an impressive website design experience. They took the time to understand what we wanted and delivered a website that looks professional, functions smoothly, and represents our business effectively. We are satisfied with the outcome and appreciate the effort and expertise they brought to the project.",
+      "name": "Mark Rose",
+      "role": "Client",
+      "company": "Certa Solutions",
+      "project": "Certa Solutions website",
+      "photo": "",
+      "logo": ""
+    }
   ]
 }

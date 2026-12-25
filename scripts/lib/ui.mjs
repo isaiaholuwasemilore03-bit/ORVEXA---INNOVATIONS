@@ -16,6 +16,11 @@ export const NAV = [
 /* ---------- icons ---------- */
 const svgI = (inner, cls = "service-icon") =>
   `<svg class="${cls}" viewBox="0 0 32 32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+export const heroIcons = {
+  monitor: svgI('<rect x="4" y="6" width="24" height="17" rx="1"/><path d="M16 23v5M10 28h12"/>'),
+  layers: svgI('<path d="M16 4 28 11 16 18 4 11zM4 16l12 7 12-7M4 21l12 7 12-7"/>'),
+  bars: svgI('<path d="M7 28v-8M16 28V13M25 28V6" stroke-width="4"/>'),
+};
 export const serviceIcons = {
   web: svgI('<rect x="3.5" y="5.5" width="25" height="21"/><path d="M3.5 11.5h25M8 8.5h.01M11.5 8.5h.01M9 17h8M9 21h14"/>'),
   store: svgI('<path d="M6 11h20l-1.5 16h-17zM11 11V9a5 5 0 0 1 10 0v2"/><path d="M12 17c1 2 7 2 8 0"/>'),
@@ -114,22 +119,22 @@ export function footer(site, services) {
   const nav = NAV.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join("");
   const svc = services.map((s) => `<li><a href="/services/#${s.id}">${esc(s.title)}</a></li>`).join("");
   const c = site.contact;
-  return `<footer class="site-footer">
+  return `${announceBar(site)}
+<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
         <img class="footer-logo" src="/assets/logo/orvexa-logo-full-360.webp" width="360" height="78" alt="${esc(site.name)} — ${esc(site.slogan)}" loading="lazy">
         <p class="footer-about">${esc(site.description)}</p>
-        ${socialLinks(site)}
+        ${Object.values(site.social).some(isSet) ? socialLinks(site) : ""}
       </div>
       <div><h2>Explore</h2><ul>${nav}</ul></div>
       <div><h2>Services</h2><ul>${svc}</ul></div>
       <div class="footer-contact"><h2>Contact</h2>
         <ul>
-          <li>Email: ${contactLine("email", c.email, "email", site)}</li>
-          <li>Phone: ${contactLine("phone", c.phone, "tel", site)}</li>
-          <li>WhatsApp: ${contactLine("wa", c.whatsapp, "wa", site)}</li>
-          <li>${esc(c.address && isSet(c.address) ? c.address : "Working remotely with clients internationally")}</li>
+          ${[["Email", c.email, "email"], ["Phone", c.phone, "tel"], ["WhatsApp", c.whatsapp, "wa"]].filter(([, v]) => isSet(v)).map(([l, v, k]) => `<li>${l}: ${contactLine(k, v, k, site)}</li>`).join("")}
+          <li><a href="/contact/#enquiry">Send us an enquiry</a></li>
+          <li>${esc(isSet(c.address) ? c.address : "Working remotely with clients internationally")}</li>
         </ul>
       </div>
     </div>
@@ -181,16 +186,18 @@ export function projectLink(p) {
 }
 export function projectTile(p, idx, { span = "w-6", ratio = "", anchor = true } = {}) {
   const link = projectLink(p);
-  const art = p.cover
-    ? pictureTag(p.cover, p.coverAlt || `${p.title} — project cover`, { sizes: "(min-width: 760px) 50vw, 100vw" })
+  const desktopScreen = p.cover
+    ? pictureTag(p.cover, p.coverAlt || `${p.title} desktop website preview`, { sizes: "(min-width: 760px) 55vw, 100vw" })
     : projectArt(idx);
-  const label = p.placeholder ? `<span class="ph-label">Placeholder · cover image to be added</span>` : "";
+  const preview = p.cover
+    ? `<div class="shot">${desktopScreen}</div>`
+    : `<div class="shot shot-empty">${desktopScreen}<span class="preview-note">Website screenshot to be added</span></div>`;
   const status = p.placeholder
-    ? `<span class="work-status">Project ${p.number} · URL to be added later</span>`
+    ? `<span class="work-status">Project ${p.number} · details to be added</span>`
     : link
     ? `<span class="work-status live">${link.external ? "View live project ↗" : "Read case study →"}</span>`
     : `<span class="work-status">Details coming soon</span>`;
-  const inner = `<div class="media">${art}${label}</div>
+  const inner = `${preview}
     <div class="work-meta"><h3>${esc(p.title)}</h3><span class="cat">${esc(p.category)}</span></div>
     <p class="work-desc">${esc(p.description)}</p>${status}`;
   const cls = `work-tile ${span} ${ratio}`.trim();

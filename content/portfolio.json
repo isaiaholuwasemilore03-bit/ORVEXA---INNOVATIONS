@@ -1,16 +1,261 @@
 {
   "_help": "Ten project slots. To publish a project fill in its fields, set \"placeholder\": false, and add a cover image path (relative to src/assets/images/). Set \"url\" to link to a live site, or set \"caseStudy\": true to generate a case-study page at /portfolio/<slug>/. To add more projects, copy a block and give it a new unique slug.",
-  "categories": ["Web Design", "E-commerce", "Software & Apps", "SEO & Marketing", "Online Presence"],
+  "categories": [
+    "Web Design",
+    "Technology & Aviation",
+    "Health & Wellness",
+    "Professional Services",
+    "Construction & Property",
+    "Electrical Services",
+    "Travel & Hospitality",
+    "Marketing & Creative"
+  ],
   "projects": [
-    { "slug": "project-01", "number": "01", "placeholder": true, "title": "Project 01", "category": "Web Design", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": true },
-    { "slug": "project-02", "number": "02", "placeholder": true, "title": "Project 02", "category": "E-commerce", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": true },
-    { "slug": "project-03", "number": "03", "placeholder": true, "title": "Project 03", "category": "Software & Apps", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": true },
-    { "slug": "project-04", "number": "04", "placeholder": true, "title": "Project 04", "category": "Web Design", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": true },
-    { "slug": "project-05", "number": "05", "placeholder": true, "title": "Project 05", "category": "SEO & Marketing", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false },
-    { "slug": "project-06", "number": "06", "placeholder": true, "title": "Project 06", "category": "E-commerce", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false },
-    { "slug": "project-07", "number": "07", "placeholder": true, "title": "Project 07", "category": "Online Presence", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false },
-    { "slug": "project-08", "number": "08", "placeholder": true, "title": "Project 08", "category": "Web Design", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false },
-    { "slug": "project-09", "number": "09", "placeholder": true, "title": "Project 09", "category": "Software & Apps", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false },
-    { "slug": "project-10", "number": "10", "placeholder": true, "title": "Project 10", "category": "Software & Apps", "description": "Project details to be added.", "cover": "", "coverAlt": "", "url": "", "caseStudy": false, "services": [], "technologies": [], "completed": "", "featured": false }
+    {
+      "slug": "project-01",
+      "number": "01",
+      "placeholder": false,
+      "title": "UAM Geomatics",
+      "category": "Technology & Aviation",
+      "description": "A digital platform presenting advanced air mobility market intelligence, geospatial modelling and forecasting resources for the future of urban aviation.",
+      "cover": "portfolio/uam-geomatics.webp",
+      "coverAlt": "Screenshot of the UAM Geomatics website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for UAM Geomatics",
+      "url": "https://www.uamgeo.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Information architecture"
+      ],
+      "technologies": [
+        "Advanced air mobility",
+        "Geospatial intelligence"
+      ],
+      "completed": "",
+      "featured": true
+    },
+    {
+      "slug": "project-02",
+      "number": "02",
+      "placeholder": false,
+      "title": "EDEN Aesthetics",
+      "category": "Health & Wellness",
+      "description": "A premium clinic website bringing together aesthetic medicine, skin and hair treatments, dental care and consultation booking in one clear digital experience.",
+      "cover": "portfolio/eden-derma.png",
+      "coverAlt": "Screenshot of the EDEN Aesthetics website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for EDEN Aesthetics",
+      "url": "https://www.edenderma.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Booking journey"
+      ],
+      "technologies": [
+        "Healthcare",
+        "Aesthetic clinic"
+      ],
+      "completed": "",
+      "featured": true
+    },
+    {
+      "slug": "project-03",
+      "number": "03",
+      "placeholder": false,
+      "title": "CIXE Investigations",
+      "category": "Professional Services",
+      "description": "A professional online presence for a specialist investigations and compliance firm, presenting its Title IX, civil rights, training and consulting services.",
+      "cover": "portfolio/cixe-investigations.png",
+      "coverAlt": "Screenshot of the CIXE Investigations website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for CIXE Investigations",
+      "url": "https://www.cixeinvestigations.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Service presentation"
+      ],
+      "technologies": [
+        "Investigations",
+        "Compliance"
+      ],
+      "completed": "",
+      "featured": true
+    },
+    {
+      "slug": "project-04",
+      "number": "04",
+      "placeholder": false,
+      "title": "Audient Group",
+      "category": "Professional Services",
+      "description": "A corporate website for a consultancy focused on fraud risk management and program integrity, making its expertise, solutions and client-focused approach easy to explore.",
+      "cover": "portfolio/audient-group.webp",
+      "coverAlt": "Screenshot of the Audient Group website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Audient Group",
+      "url": "https://www.audientgroup.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Corporate identity online"
+      ],
+      "technologies": [
+        "Consulting",
+        "Fraud risk management"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-05",
+      "number": "05",
+      "placeholder": false,
+      "title": "Silver Lining",
+      "category": "Web Design",
+      "description": "A brand-led website experience for Silver Lining, structured to introduce the organisation and guide visitors through its online presence.",
+      "cover": "portfolio/silver-lining.webp",
+      "coverAlt": "Screenshot of the Silver Lining website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Silver Lining",
+      "url": "https://monicazhang0316.wixstudio.com/silverlining",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development"
+      ],
+      "technologies": [
+        "Wix Studio"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-06",
+      "number": "06",
+      "placeholder": false,
+      "title": "Cielomar",
+      "category": "Health & Wellness",
+      "description": "A welcoming website for an eating-disorder recovery community, clearly introducing its care philosophy, programmes, team information and admissions enquiries.",
+      "cover": "portfolio/cielomar.webp",
+      "coverAlt": "Screenshot of the Cielomar website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Cielomar",
+      "url": "https://www.cielomaredr.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Information architecture"
+      ],
+      "technologies": [
+        "Healthcare",
+        "Recovery services"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-07",
+      "number": "07",
+      "placeholder": false,
+      "title": "Certa Building Solutions",
+      "category": "Construction & Property",
+      "description": "A service-led website for a building-envelope consultancy, organising its rehabilitation, new-construction, assessment and property consulting services.",
+      "cover": "portfolio/certa-solutions.webp",
+      "coverAlt": "Screenshot of the Certa Building Solutions website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Certa Building Solutions",
+      "url": "https://www.certasolutions.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Service presentation"
+      ],
+      "technologies": [
+        "Building science",
+        "Property consulting"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-08",
+      "number": "08",
+      "placeholder": false,
+      "title": "Percival Company",
+      "category": "Electrical Services",
+      "description": "A straightforward business website for a licensed electrical contractor, highlighting commercial electrical services, service expectations and ways to request a consultation.",
+      "cover": "portfolio/percival-company.webp",
+      "coverAlt": "Screenshot of the Percival Company website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Percival Company",
+      "url": "https://www.percivalco.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Lead generation"
+      ],
+      "technologies": [
+        "Electrical contracting",
+        "Commercial services"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-09",
+      "number": "09",
+      "placeholder": false,
+      "title": "Casa Del Mar Exuma",
+      "category": "Travel & Hospitality",
+      "description": "A luxury property website showcasing beachfront villas in Exuma, with property details, investment information and ways to explore the destination.",
+      "cover": "portfolio/casa-del-mar.webp",
+      "coverAlt": "Screenshot of the Casa Del Mar Exuma website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Casa Del Mar Exuma",
+      "url": "https://www.casadelmar-exuma.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development",
+        "Property presentation"
+      ],
+      "technologies": [
+        "Luxury villas",
+        "Hospitality"
+      ],
+      "completed": "",
+      "featured": false
+    },
+    {
+      "slug": "project-10",
+      "number": "10",
+      "placeholder": false,
+      "title": "Groowth by TJ",
+      "category": "Marketing & Creative",
+      "description": "A dedicated brand website for Groowth by TJ, providing a central online destination for visitors to learn about the brand and its offering.",
+      "cover": "portfolio/groowthbytj.webp",
+      "coverAlt": "Screenshot of the Groowth by TJ website homepage",
+      "mobileCover": "",
+      "mobileCoverAlt": "Mobile website preview for Groowth by TJ",
+      "url": "https://www.groowthbytj.com/",
+      "caseStudy": false,
+      "services": [
+        "Web design",
+        "Website development"
+      ],
+      "technologies": [
+        "Brand website"
+      ],
+      "completed": "",
+      "featured": false
+    }
   ]
 }

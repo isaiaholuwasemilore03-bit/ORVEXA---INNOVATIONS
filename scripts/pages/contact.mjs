@@ -1,4 +1,4 @@
-import { esc, isSet, placeholderText } from "../lib/util.mjs";
+import { esc, isSet } from "../lib/util.mjs";
 import { xMark } from "../lib/art.mjs";
 import { pageHero, formFields, faq, socialLinks, contactLine, slot } from "../lib/ui.mjs";
 
@@ -42,13 +42,13 @@ ${pageHero({
 
     <aside class="reveal" aria-labelledby="info-title">
       <span class="eyebrow">Business contact</span>
-      <h2 class="h3" id="info-title" style="margin-bottom:1.6rem">Prefer to reach out directly?</h2>
-      <div class="info-block"><h3>Email</h3><p>${contactLine("email", c.email, "email", site)}</p></div>
-      <div class="info-block"><h3>Phone</h3><p>${contactLine("phone", c.phone, "tel", site)}</p></div>
-      <div class="info-block"><h3>WhatsApp</h3><p>${contactLine("wa", c.whatsapp, "wa", site)}</p></div>
-      <div class="info-block"><h3>Hours</h3><p>${isSet(c.hours) ? esc(c.hours) : placeholderText(c.hours)}</p></div>
+      <h2 class="h3" id="info-title" style="margin-bottom:1.6rem">How we work with you.</h2>
+      ${isSet(c.email) ? `<div class="info-block"><h3>Email</h3><p>${contactLine("email", c.email, "email", site)}</p></div>` : ""}
+      ${isSet(c.phone) ? `<div class="info-block"><h3>Phone</h3><p>${contactLine("phone", c.phone, "tel", site)}</p></div>` : ""}
+      ${isSet(c.whatsapp) ? `<div class="info-block"><h3>WhatsApp</h3><p>${contactLine("wa", c.whatsapp, "wa", site)}</p></div>` : ""}
+      ${isSet(c.hours) ? `<div class="info-block"><h3>Hours</h3><p>${esc(c.hours)}</p></div>` : ""}
       <div class="info-block"><h3>Location &amp; remote working</h3><p>${esc(c.workingModel)}${isSet(c.address) ? `<br>${esc(c.address)}` : ""}</p></div>
-      <div class="info-block"><h3>Follow ORVEXA</h3>${socialLinks(site)}</div>
+      ${Object.values(site.social).some(isSet) ? `<div class="info-block"><h3>Follow ORVEXA</h3>${socialLinks(site)}</div>` : ""}
       <div style="margin-top:2rem">${slot(images, "contact-side", { ratio: "4 / 3", sizes: "(min-width: 980px) 30vw, 100vw" })}</div>
     </aside>
   </div>
