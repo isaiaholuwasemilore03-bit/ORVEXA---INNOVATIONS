@@ -3,18 +3,12 @@ import { silhouette } from "../lib/art.mjs";
 import { serviceIcons, heroIcons, slot, projectTile, cta, arrow } from "../lib/ui.mjs";
 
 export function teamPreview(ctx, { dark = true, heading = true } = {}) {
-  const { team } = ctx;
-  const cards = team.members.filter((m) => !m.placeholder).map((m) => {
-    const photo = m.photo
-      ? `<div class="media"><img src="/assets/images/team/${esc(m.photo)}" alt="${esc(m.photoAlt || m.name)}" loading="lazy" decoding="async"></div>`
-      : `<div class="media"><div class="silhouette">${silhouette}</div><span class="ph-label">Photo to be added</span></div>`;
-    const name = m.name ? esc(m.name) : "Name to be added";
-    const badge = m.placeholder
-      ? `<span class="badge">Role slot · not yet filled</span>`
-      : `<span class="badge">${m.relationship === "collaborator" ? "Independent collaborator" : "ORVEXA team member"}</span>`;
-    return `<li class="member reveal">${photo}<h3>${name}</h3><span class="role">${esc(m.role)}</span>${m.bio ? `<p class="bio">${esc(m.bio)}</p>` : ""}${badge}</li>`;
+  const cards = ctx.team.members.map((m, i) => {
+    const isFounder = Boolean(m.name);
+    const initials = isFounder ? "AO" : String(i + 1).padStart(2, "0");
+    return `<li class="member team-card reveal"><div class="team-monogram" aria-hidden="true">${initials}</div><span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${isFounder ? esc(m.name) : esc(m.role)}</h3><span class="role">${isFounder ? "Founder" : "Specialist role"}</span>${isFounder ? `<p class="bio">${esc(m.bio)}</p>` : `<p class="bio">Team member details will be added when confirmed.</p>`}</li>`;
   }).join("");
-  return cards ? `<ul class="team-grid">${cards}</ul>` : "";
+  return `<ul class="team-grid team-grid-four">${cards}</ul>`;
 }
 
 export function testimonialBlock(ctx) {
@@ -76,6 +70,8 @@ export default function home(ctx) {
   <div class="section-head row reveal"><div><span class="eyebrow">Selected work</span><h2 class="h2" id="work-title">Ideas made tangible.</h2><p class="lead">A look at projects and work in progress. We only describe confirmed work and supplied details.</p></div><a class="btn btn-ghost" href="/portfolio/">View the portfolio ${arrow}</a></div>
   <div class="work-grid">${tiles}</div>
 </div></section>
+
+<section class="section on-light" aria-labelledby="team-home-title"><div class="container"><div class="section-head row reveal"><div><span class="eyebrow">The people behind ORVEXA</span><h2 class="h2" id="team-home-title">A focused team. A shared standard.</h2><p class="lead">Meet the leadership and specialist roles behind our work.</p></div><a class="link-arrow" href="/about/#team">Meet the team →</a></div>${teamPreview(ctx)}</div></section>
 
 <section class="section on-light" aria-labelledby="process-title"><div class="container">
   <div class="section-head row reveal"><div><span class="eyebrow">A clear way forward</span><h2 class="h2" id="process-title">From first conversation to launch.</h2><p class="lead">A collaborative process that keeps the work focused and the next step clear.</p></div><a class="link-arrow" href="/process/">See how we work →</a></div>

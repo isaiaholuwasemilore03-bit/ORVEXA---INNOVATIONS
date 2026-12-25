@@ -9,7 +9,7 @@ import about from "./pages/about.mjs";
 import services from "./pages/services.mjs";
 import portfolio, { caseStudyPages } from "./pages/portfolio.mjs";
 import processPage from "./pages/process.mjs";
-import careers from "./pages/careers.mjs";
+import globalReach from "./pages/global-reach.mjs";
 import contact from "./pages/contact.mjs";
 import { privacy, terms, notFound } from "./pages/legal.mjs";
 
@@ -125,7 +125,7 @@ ${footer(site, ctx.services)}
 }
 
 /* ---- pages ---- */
-const pages = [home, about, services, portfolio, processPage, careers, contact, privacy, terms, notFound].map((fn) => fn(ctx));
+const pages = [home, about, services, portfolio, processPage, globalReach, contact, privacy, terms, notFound].map((fn) => fn(ctx));
 pages.push(...caseStudyPages(ctx));
 for (const p of pages) {
   const file = p.file ? path.join(DIST, p.file) : path.join(DIST, p.path, "index.html");

@@ -1,10 +1,37 @@
 {
-  "_help": "Team slots. Fill in name, bio and photo, then set \"placeholder\": false. 'relationship' must be 'employee' or 'collaborator' so visitors can tell them apart. Only add real people, with their consent. Photos go in src/assets/images/team/.",
+  "_help": "The founder is named. Other profiles are role placeholders until real names and details are supplied. No staff photographs are displayed.",
   "members": [
-    { "role": "Founder & CEO", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
-    { "role": "Technical Lead", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
-    { "role": "UI/UX Designer", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
-    { "role": "Frontend Developer", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" },
-    { "role": "Growth & Client Relations", "placeholder": true, "name": "", "relationship": "employee", "bio": "", "photo": "", "photoAlt": "", "linkedin": "" }
+    {
+      "role": "Founder",
+      "name": "Akinpelumi Isaiah .O",
+      "placeholder": false,
+      "relationship": "founder",
+      "bio": "Founder of ORVEXA INNOVATIONS.",
+      "photo": ""
+    },
+    {
+      "role": "Web Development Specialist",
+      "name": "",
+      "placeholder": true,
+      "relationship": "role-placeholder",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "role": "UI/UX & Brand Designer",
+      "name": "",
+      "placeholder": true,
+      "relationship": "role-placeholder",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "role": "Digital Marketing Specialist",
+      "name": "",
+      "placeholder": true,
+      "relationship": "role-placeholder",
+      "bio": "",
+      "photo": ""
+    }
   ]
 }

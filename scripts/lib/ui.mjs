@@ -5,11 +5,11 @@ import { blueprintArt, projectArt, silhouette } from "./art.mjs";
 
 export const NAV = [
   { href: "/", label: "Home", key: "home" },
-  { href: "/about/", label: "About Us", key: "about" },
   { href: "/services/", label: "Services", key: "services" },
+  { href: "/global-reach/", label: "Global Reach", key: "global-reach" },
+  { href: "/about/", label: "About Us", key: "about" },
   { href: "/portfolio/", label: "Portfolio", key: "portfolio" },
   { href: "/process/", label: "Our Process", key: "process" },
-  { href: "/careers/", label: "Careers", key: "careers" },
   { href: "/contact/", label: "Contact", key: "contact" },
 ];
 
@@ -78,7 +78,7 @@ export function slot(images, name, { ratio = "4 / 3", sizes } = {}) {
 export function announceBar(site) {
   const group = (hidden) =>
     `<div class="announce-group"${hidden ? ' aria-hidden="true"' : ""}>${site.announcements.map((m) => `<span class="announce-item">${esc(m)}</span>`).join("")}</div>`;
-  return `<div class="announce" data-announce role="region" aria-label="Announcements">
+  return `<div class="announce security-announce" data-announce role="region" aria-label="Security notice">
   <div class="announce-viewport"><div class="announce-track">${group(false)}${group(true)}</div></div>
   <button type="button" class="announce-toggle" data-announce-toggle aria-pressed="false" aria-label="Pause scrolling announcements">
     <svg class="i-pause" width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><rect x="1.5" y="1" width="2.4" height="8"/><rect x="6.1" y="1" width="2.4" height="8"/></svg>
@@ -89,7 +89,7 @@ export function announceBar(site) {
 
 export function header(site, current) {
   const links = NAV.map((n) => `<li><a href="${n.href}"${n.key === current ? ' aria-current="page"' : ""}>${esc(n.label)}</a></li>`).join("");
-  return `<header class="site-header">
+  return `${announceBar(site)}<header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="/" aria-label="${esc(site.name)} — home">
       <img src="/assets/logo/orvexa-symbol-96.png" srcset="/assets/logo/orvexa-symbol-96.png 1x, /assets/logo/orvexa-symbol-192.png 2x" width="46" height="33" alt="">
@@ -119,8 +119,7 @@ export function footer(site, services) {
   const nav = NAV.map((n) => `<li><a href="${n.href}">${esc(n.label)}</a></li>`).join("");
   const svc = services.map((s) => `<li><a href="/services/#${s.id}">${esc(s.title)}</a></li>`).join("");
   const c = site.contact;
-  return `${announceBar(site)}
-<footer class="site-footer">
+  return `<footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
@@ -132,7 +131,7 @@ export function footer(site, services) {
       <div><h2>Services</h2><ul>${svc}</ul></div>
       <div class="footer-contact"><h2>Contact</h2>
         <ul>
-          ${[["Email", c.email, "email"], ["Phone", c.phone, "tel"], ["WhatsApp", c.whatsapp, "wa"]].filter(([, v]) => isSet(v)).map(([l, v, k]) => `<li>${l}: ${contactLine(k, v, k, site)}</li>`).join("")}
+          ${[["Email", c.email, "email"], ["WhatsApp", c.whatsapp, "wa"]].filter(([, v]) => isSet(v)).map(([l, v, k]) => `<li>${l}: ${contactLine(k, v, k, site)}</li>`).join("")}
           <li><a href="/contact/#enquiry">Send us an enquiry</a></li>
           <li>${esc(isSet(c.address) ? c.address : "Working remotely with clients internationally")}</li>
         </ul>

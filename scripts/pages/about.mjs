@@ -58,7 +58,7 @@ ${pageHero({
   </div>
 </section>
 
-${ctx.team.members.some((m) => !m.placeholder) ? `<section class="section on-graphite" id="team" aria-labelledby="team-title"><div class="container"><div class="section-head"><span class="eyebrow">Team</span><h2 class="h2" id="team-title">The team.</h2></div>${teamPreview(ctx)}</div></section>` : ""}
+${`<section class="section on-graphite" id="team" aria-labelledby="team-title"><div class="container"><div class="section-head"><span class="eyebrow">Team</span><h2 class="h2" id="team-title">The people behind ORVEXA.</h2><p class="lead">A founder-led studio supported by specialist roles across design, development and digital growth.</p></div>${teamPreview(ctx)}</div></section>`}
 
 <section class="section on-light" aria-labelledby="why-title">
   <div class="container split">
