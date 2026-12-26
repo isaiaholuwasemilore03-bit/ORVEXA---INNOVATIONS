@@ -36,6 +36,14 @@ export default function services(ctx) {
       delivery: ["Review existing listings", "Confirm business details and eligibility", "Update profiles and key information", "Check consistency and maintain"],
     },
   };
+  // Unsplash-hosted photographs (free Unsplash License), chosen to avoid people, faces and hands.
+  const servicePhotos = {
+    ecommerce: "https://images.unsplash.com/photo-1792490681728-b65dc6f10ea1?auto=format&fit=crop&w=1600&q=85",
+    seo: "https://images.unsplash.com/photo-1709281847802-9aef10b6d4bf?auto=format&fit=crop&w=1600&q=85",
+    software: "https://images.unsplash.com/photo-1781914476939-91a41b914899?auto=format&fit=crop&w=1600&q=85",
+    marketing: "https://images.unsplash.com/photo-1784729553968-07da5d7b7c99?auto=format&fit=crop&w=1600&q=85",
+    visibility: "https://images.unsplash.com/photo-1650526087824-163941841b52?auto=format&fit=crop&w=1600&q=85",
+  };
   const blocks = list.map((s) => {
     const d = detail[s.id];
     const cards = [
@@ -47,7 +55,7 @@ export default function services(ctx) {
     return `
   <article class="service-block reveal" id="${s.id}" aria-labelledby="${s.id}-h">
     <div class="service-feature">
-      <img class="service-pic" src="/assets/images/art/${s.id}.webp" alt="Visual illustrating ${esc(s.title)}" width="1200" height="900" loading="lazy" decoding="async">
+      <img class="service-pic" src="${s.id === "web-design" ? "/assets/images/art/web-design.webp" : servicePhotos[s.id]}" alt="${esc(s.title)} service photograph" width="1200" height="900" loading="lazy" decoding="async">
       <div class="service-feature-copy"><div class="num">${serviceIcons[s.icon]}<span>SERVICE ${s.number}</span></div><h2 class="h2" id="${s.id}-h">${esc(s.title)}</h2><p class="lead" style="color:var(--ink)">${esc(s.intro)}</p><p>${esc(s.importance)}</p>${s.note ? `<div class="note-box"><strong>Please note</strong>${esc(s.note)}</div>` : ""}<div class="btn-row" style="margin-top:1.5rem"><a class="btn btn-ghost" href="/contact/?service=${encodeURIComponent(s.title)}#enquiry">Enquire about this ${arrow}</a></div></div>
     </div>
     <div class="service-detail-grid">${cards.map(([heading, content]) => `<section class="service-detail-card"><h3>${heading}</h3>${heading === "What It Includes" ? `<ul class="offer-list">${content}</ul>` : content}</section>`).join("")}</div>
