@@ -25,9 +25,9 @@ ${pageHero({
       <form class="form" id="project-form" data-form data-endpoint="/api/contact" novalidate aria-labelledby="enq-title">
         <input type="hidden" name="type" value="project">
         <div class="two">${f("name", "Full name", { required: true, autocomplete: "name" })}${f("company", "Business or company name", { optional: true, autocomplete: "organization" })}</div>
-        <div>${f("email", "Email address", { type: "email", required: true, autocomplete: "email" })}</div>
+        <div class="two">${f("email", "Email address", { type: "email", required: true, autocomplete: "email" })}${f("phone", "Phone number", { type: "tel", optional: true, autocomplete: "tel" })}</div>
         <div class="two">${f("country", "Country", { required: true, autocomplete: "country-name" })}${sel("service", "Service required", svcOptions, { required: true })}</div>
-        ${sel("budget", "Estimated project budget", ["Under $1,000", "$1,000 – $3,000", "$3,000 – $10,000", "$10,000 – $25,000", "$25,000+", "Not sure yet"], { optional: true, placeholder: "Prefer not to say" })}
+        ${sel("budget", "Estimated project budget", ["$300 – $500", "$500 – $1,000", "$1,000 – $3,000", "$3,000 – $5,000", "$5,000 – $10,000", "$10,000+"], { optional: true, placeholder: "Prefer not to say" })}
         ${area("message", "Project description", { required: true, min: 30 })}
         <div class="field"><fieldset data-required-radio aria-describedby="contact-method-err"><legend>Preferred contact method</legend>
           <div class="radio-row">${["Email", "WhatsApp", "Google Meet"].map((m, i) => `<label><input type="radio" name="contactMethod" value="${m}"${i === 0 ? " required" : ""}> ${m}</label>`).join("")}</div>
