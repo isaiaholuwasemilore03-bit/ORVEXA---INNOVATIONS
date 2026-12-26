@@ -4,12 +4,14 @@ import { serviceIcons, heroIcons, slot, projectTile, cta, arrow } from "../lib/u
 
 export function teamPreview(ctx, { dark = true, heading = true } = {}) {
   const cards = ctx.team.members.map((m, i) => {
-    const isFounder = Boolean(m.name);
-    const initials = isFounder ? "AO" : String(i + 1).padStart(2, "0");
-    const portrait = isFounder ? `<div class="founder-portrait"><img src="/assets/images/team/akinpelumi-isaiah-founder.png" alt="Akinpelumi Isaiah .O, Founder of ORVEXA INNOVATIONS" loading="lazy" decoding="async"></div>` : `<div class="team-monogram" aria-hidden="true">${initials}</div>`;
-    return `<li class="member team-card reveal">${portrait}<span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${isFounder ? esc(m.name) : esc(m.role)}</h3><span class="role">${isFounder ? "Founder" : "Specialist role"}</span>${isFounder ? `<p class="bio">${esc(m.bio)}</p>` : `<p class="bio">Team member details will be added when confirmed.</p>`}</li>`;
+    const isFounder = m.relationship === "founder" || m.role === "Founder";
+    const photo = m.photo || (isFounder ? "akinpelumi-isaiah-founder.png" : "");
+    const image = photo
+      ? `<div class="team-photo${isFounder ? " team-photo-founder" : ""}"><img src="/assets/images/team/${esc(photo)}" alt="${esc(m.name)}${isFounder ? ", Founder of ORVEXA INNOVATIONS" : ""}" loading="lazy" decoding="async"></div>`
+      : `<div class="team-photo team-photo-empty" aria-hidden="true"><span>${String(i + 1).padStart(2, "0")}</span></div>`;
+    return `<li class="member team-card reveal">${image}<span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${esc(m.name || m.role)}</h3><span class="role">${esc(isFounder ? "Founder" : (m.role || "Team Member"))}</span></li>`;
   }).join("");
-  return `<ul class="team-grid team-grid-four">${cards}</ul>`;
+  return `<ul class="team-grid team-grid-five">${cards}</ul>`;
 }
 
 export function testimonialBlock(ctx) {
@@ -27,7 +29,7 @@ export function testimonialBlock(ctx) {
 
 export default function home(ctx) {
   const { site, services, process: proc, portfolio, images } = ctx;
-  const featured = portfolio.projects.filter((p) => p.featured).slice(0, 3);
+  const featured = portfolio.projects.filter((p) => p.featured);
   const tiles = featured.map((p, i) => projectTile(p, portfolio.projects.indexOf(p), { span: i === 0 ? "w-12 lead-tile" : "w-6", anchor: false })).join("");
   const tm = testimonialBlock(ctx);
   const art = { "web-design": "web-design", ecommerce: "ecommerce", seo: "seo", software: "software", marketing: "marketing", visibility: "visibility" };
@@ -69,7 +71,13 @@ export default function home(ctx) {
 
 <section class="section on-dark editorial-work" aria-labelledby="work-title"><div class="container">
   <div class="section-head reveal"><span class="eyebrow">Selected work</span><h2 class="h2" id="work-title">A closer look at <span class="gold-text">what we create.</span></h2><p class="lead">Website design, development and digital experiences shaped around distinct business goals.</p></div>
-  <div class="editorial-projects">${featured.map((p, i) => `<article class="editorial-project reveal"><a class="editorial-project-visual" href="/portfolio/" aria-label="View ${esc(p.name || p.title)} project">${projectTile(p, portfolio.projects.indexOf(p), { span: "w-12", anchor: false })}</a><div class="editorial-project-copy"><span class="project-number">0${i + 1} / SELECTED PROJECT</span><span class="eyebrow">${esc(p.category || "Digital experience")}</span><h3>${esc(p.name || p.title)}</h3><p>${esc(p.summary || p.description || "A considered digital experience developed around the project's goals.")}</p><a class="btn btn-primary" href="/portfolio/">View Project ${arrow}</a></div></article>`).join("")}</div>
+  <div class="editorial-projects">${featured.map((p, i) => {
+    const cover = p.cover ? `/assets/images/${esc(p.cover)}` : "";
+    const target = p.url && !String(p.url).startsWith("[") ? esc(p.url) : "/portfolio/";
+    const external = target.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : "";
+    const visual = cover ? `<div class="editorial-mockup"><div class="editorial-browser"><span></span><span></span><span></span><b>${esc(p.title)}</b></div><div class="editorial-screen"><img src="${cover}" alt="${esc(p.coverAlt || `${p.title} website preview`)}" loading="lazy" decoding="async"></div><div class="editorial-device"><div class="editorial-device-screen"><img src="${cover}" alt="" loading="lazy" decoding="async"></div></div></div>` : `<div class="editorial-mockup editorial-mockup-empty"><span>ORVEXA / PROJECT ${String(i + 1).padStart(2, "0")}</span></div>`;
+    return `<article class="editorial-project reveal"><a class="editorial-project-visual" href="${target}"${external} aria-label="View ${esc(p.title)} project">${visual}</a><div class="editorial-project-copy"><span class="project-number">${String(i + 1).padStart(2, "0")} / SELECTED PROJECT</span><span class="eyebrow">${esc(p.category || "Digital experience")} / WEBSITE DESIGN & DEVELOPMENT</span><h3>${esc(p.title)}</h3><p>${esc(p.description || "A considered digital experience developed around the project's goals.")}</p><ul class="project-services">${(p.services || []).slice(0, 3).map((service) => `<li>${esc(service)}</li>`).join("")}</ul><a class="btn btn-primary" href="${target}"${external}>View Project ${arrow}</a></div></article>`;
+  }).join("")}</div>
   <a class="link-arrow" href="/portfolio/">Explore all selected work →</a>
 </div></section>
 

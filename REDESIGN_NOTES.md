@@ -1,15 +1,18 @@
-# ORVEXA full-site redesign
+# ORVEXA INNOVATIONS — redesign notes
 
-This package contains a coordinated redesign across the shared design system and all generated page templates.
+## Homepage direction
+- Refined black, gold and white visual identity with more restrained, consistent typography.
+- Hero section uses a concise headline, supporting copy and clear calls to action.
+- Selected Work uses the supplied editorial case-study composition for every featured project: large desktop preview, overlapping device preview, numbered project label, category, title, summary, services and a View Project link.
+- Five-person team presentation: founder portrait plus the four supplied team photographs and names.
+- Security announcement ticker scrolls continuously across the top of every page; reduced-motion preferences are respected.
+- Homepage includes About, Services, Selected Work, Team, Process, Why ORVEXA, Global Reach, supporting brand story, feedback and final contact CTA sections.
 
-## Design direction
-- Original ORVEXA black, warm-white and gold palette retained.
-- Reference-informed editorial structure: bold hero, concise intro, service cards, selected work, process stages, studio/approach section, feedback and strong contact CTA.
-- Shared page hero, typography, cards, spacing, navigation and footer styling applied across Home, About, Services, Portfolio, Process, Careers, Contact, Privacy, Terms and the 404 page.
-- Responsive desktop, tablet and mobile layouts.
+## Team photographs
+The four team portraits are cropped from the four photographs supplied by the site owner. No AI-generated replacements are used for these four team members. Names are shown as supplied. Role titles remain generic until confirmed.
 
-## Build and checks
-- `npm run build` generates 10 pages in `dist/`.
-- `node scripts/check.mjs` checks generated pages and internal references.
-- Contact form delivery remains dependent on the documented environment variables; do not claim it sends email until configured and tested.
-- Sample testimonials and placeholder portfolio items remain identified as such. Replace only with verified client material.
+## Deployment
+- Build: `npm run build`
+- Validation: `node scripts/check.mjs`
+- Build output is generated in `dist/`; do not upload `dist/` as source.
+- Cloudflare Worker deployment remains configured through `wrangler.jsonc`.
