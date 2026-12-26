@@ -178,13 +178,10 @@ export function pageHero({ eyebrow, title, lead, crumb, mark }) {
 
 /* ---------- portfolio tile ---------- */
 export function projectLink(p) {
-  if (p.placeholder) return null;
-  if (p.caseStudy) return { href: `/portfolio/${p.slug}/`, external: false };
-  if (isSet(p.url)) return { href: p.url, external: true };
+  // Portfolio is intentionally display-only: no project links or case-study navigation.
   return null;
 }
 export function projectTile(p, idx, { span = "w-6", ratio = "", anchor = true } = {}) {
-  const link = projectLink(p);
   const desktopScreen = p.cover
     ? pictureTag(p.cover, p.coverAlt || `${p.title} desktop website preview`, { sizes: "(min-width: 760px) 55vw, 100vw" })
     : projectArt(idx);
@@ -193,18 +190,12 @@ export function projectTile(p, idx, { span = "w-6", ratio = "", anchor = true } 
     : `<div class="shot shot-empty">${desktopScreen}<span class="preview-note">Website screenshot to be added</span></div>`;
   const status = p.placeholder
     ? `<span class="work-status">Project ${p.number} · details to be added</span>`
-    : link
-    ? `<span class="work-status live">${link.external ? "View live project ↗" : "Read case study →"}</span>`
-    : `<span class="work-status">Details coming soon</span>`;
+    : `<span class="work-status">Selected work</span>`;
   const inner = `${preview}
     <div class="work-meta"><h3>${esc(p.title)}</h3><span class="cat">${esc(p.category)}</span></div>
     <p class="work-desc">${esc(p.description)}</p>${status}`;
   const cls = `work-tile ${span} ${ratio}`.trim();
   const data = `data-category="${esc(p.category)}"`;
-  if (link) {
-    const ext = link.external ? ' target="_blank" rel="noopener noreferrer"' : "";
-    return `<a class="${cls} reveal" href="${esc(link.href)}"${ext} ${data}>${inner}</a>`;
-  }
   return `<article class="${cls} reveal" ${data}${anchor ? ` id="${esc(p.slug)}"` : ""}>${inner}</article>`;
 }
 

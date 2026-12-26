@@ -9,7 +9,7 @@ export function teamPreview(ctx, { dark = true, heading = true } = {}) {
     const image = photo
       ? `<div class="team-photo${isFounder ? " team-photo-founder" : ""}"><img src="/assets/images/team/${esc(photo)}" alt="${esc(m.name)}${isFounder ? ", Founder of ORVEXA INNOVATIONS" : ""}" loading="lazy" decoding="async"></div>`
       : `<div class="team-photo team-photo-empty" aria-hidden="true"><span>${String(i + 1).padStart(2, "0")}</span></div>`;
-    return `<li class="member team-card reveal">${image}<span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${esc(m.name || m.role)}</h3><span class="role">${esc(isFounder ? "Founder" : (m.role || "Team Member"))}</span></li>`;
+    return `<li class="member team-card reveal">${image}<span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${esc(m.name || m.role)}</h3><span class="role">${esc(m.role || (isFounder ? "Founder" : "Team Member"))}</span></li>`;
   }).join("");
   return `<ul class="team-grid team-grid-five">${cards}</ul>`;
 }
@@ -73,10 +73,8 @@ export default function home(ctx) {
   <div class="section-head reveal"><span class="eyebrow">Selected work</span><h2 class="h2" id="work-title">A closer look at <span class="gold-text">what we create.</span></h2><p class="lead">Website design, development and digital experiences shaped around distinct business goals.</p></div>
   <div class="editorial-projects">${featured.map((p, i) => {
     const cover = p.cover ? `/assets/images/${esc(p.cover)}` : "";
-    const target = p.url && !String(p.url).startsWith("[") ? esc(p.url) : "/portfolio/";
-    const external = target.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : "";
     const visual = cover ? `<div class="editorial-mockup"><div class="editorial-browser"><span></span><span></span><span></span><b>${esc(p.title)}</b></div><div class="editorial-screen"><img src="${cover}" alt="${esc(p.coverAlt || `${p.title} website preview`)}" loading="lazy" decoding="async"></div><div class="editorial-device"><div class="editorial-device-screen"><img src="${cover}" alt="" loading="lazy" decoding="async"></div></div></div>` : `<div class="editorial-mockup editorial-mockup-empty"><span>ORVEXA / PROJECT ${String(i + 1).padStart(2, "0")}</span></div>`;
-    return `<article class="editorial-project reveal"><a class="editorial-project-visual" href="${target}"${external} aria-label="View ${esc(p.title)} project">${visual}</a><div class="editorial-project-copy"><span class="project-number">${String(i + 1).padStart(2, "0")} / SELECTED PROJECT</span><span class="eyebrow">${esc(p.category || "Digital experience")} / WEBSITE DESIGN & DEVELOPMENT</span><h3>${esc(p.title)}</h3><p>${esc(p.description || "A considered digital experience developed around the project's goals.")}</p><ul class="project-services">${(p.services || []).slice(0, 3).map((service) => `<li>${esc(service)}</li>`).join("")}</ul><a class="btn btn-primary" href="${target}"${external}>View Project ${arrow}</a></div></article>`;
+    return `<article class="editorial-project reveal"><div class="editorial-project-visual" aria-label="${esc(p.title)} project preview">${visual}</div><div class="editorial-project-copy"><span class="project-number">${String(i + 1).padStart(2, "0")} / SELECTED PROJECT</span><span class="eyebrow">${esc(p.category || "Digital experience")} / WEBSITE DESIGN & DEVELOPMENT</span><h3>${esc(p.title)}</h3><p>${esc(p.description || "A considered digital experience developed around the project's goals.")}</p><ul class="project-services">${(p.services || []).slice(0, 3).map((service) => `<li>${esc(service)}</li>`).join("")}</ul></div></article>`;
   }).join("")}</div>
   <a class="link-arrow" href="/portfolio/">Explore all selected work →</a>
 </div></section>

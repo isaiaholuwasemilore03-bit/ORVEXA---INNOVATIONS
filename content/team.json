@@ -2,7 +2,7 @@
   "_help": "Founder and four supplied team portraits. The photographs are user-provided source images, not AI replacements. Confirm titles before publishing role-specific claims.",
   "members": [
     {
-      "role": "Founder",
+      "role": "Founder & Creative Director",
       "name": "Akinpelumi Isaiah .O",
       "placeholder": false,
       "relationship": "founder",
@@ -10,7 +10,7 @@
       "photo": "akinpelumi-isaiah-founder.png"
     },
     {
-      "role": "Team Member",
+      "role": "Web Development Specialist",
       "name": "Yuy Jackson Franklin",
       "placeholder": false,
       "relationship": "team-member",
@@ -18,7 +18,7 @@
       "photo": "yuy-jackson-franklin.jpg"
     },
     {
-      "role": "Team Member",
+      "role": "UI/UX & Brand Designer",
       "name": "Elizabeth Jackson",
       "placeholder": false,
       "relationship": "team-member",
@@ -26,7 +26,7 @@
       "photo": "elizabeth-jackson.jpg"
     },
     {
-      "role": "Team Member",
+      "role": "Digital Marketing Specialist",
       "name": "Jessica Clergy",
       "placeholder": false,
       "relationship": "team-member",
@@ -34,7 +34,7 @@
       "photo": "jessica-clergy.jpg"
     },
     {
-      "role": "Team Member",
+      "role": "Business Operations Specialist",
       "name": "Sophia James",
       "placeholder": false,
       "relationship": "team-member",
