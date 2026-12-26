@@ -477,12 +477,10 @@ body.menu-open { overflow: hidden; }
 .platform small { display: block; font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); margin-top: 0.4rem; }
 
 /* ---------- about ---------- */
-.mission-vision { display: grid; grid-template-columns: 1fr 1fr; }
-.mv-panel { min-width: 0; padding: clamp(2rem, 4vw, 4rem) var(--gutter); }
-.mv-panel .h2 { margin-top: 1rem; font-size: clamp(1.2rem, 1.65vw, 1.65rem); line-height: 1.45; }
-@media (max-width: 640px) {
-  .mission-vision { grid-template-columns: 1fr; }
-}
+.mission-vision { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .mission-vision { grid-template-columns: 1fr 1fr; } }
+.mv-panel { padding: clamp(3rem, 7vw, 6rem) var(--gutter); }
+.mv-panel .h2 { margin-top: 1rem; }
 .mv-panel.dark { background: var(--black); color: var(--white); }
 .mv-panel.graph { background: var(--graphite); color: var(--white); }
 .values-list li { display: grid; grid-template-columns: 3rem 1fr; gap: 1rem 2rem; padding: 1.6rem 0; border-bottom: 1px solid var(--line-light); align-items: baseline; }

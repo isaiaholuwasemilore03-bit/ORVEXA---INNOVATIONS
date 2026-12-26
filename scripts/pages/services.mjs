@@ -36,14 +36,13 @@ export default function services(ctx) {
       delivery: ["Review existing listings", "Confirm business details and eligibility", "Update profiles and key information", "Check consistency and maintain"],
     },
   };
-  // Real photographs from Unsplash, each listed as free under the Unsplash License.
-  // These photos show objects/screens only; no people, faces or hands are intended.
+  // Unsplash-hosted photographs (free Unsplash License), chosen to avoid people, faces and hands.
   const servicePhotos = {
-    ecommerce: "/assets/images/art/ecommerce.webp",
-    seo: "/assets/images/art/seo.webp",
-    software: "/assets/images/art/software.webp",
-    marketing: "/assets/images/art/marketing.webp",
-    visibility: "/assets/images/art/visibility.webp",
+    ecommerce: "https://images.unsplash.com/photo-1792490681728-b65dc6f10ea1?auto=format&fit=crop&w=1600&q=85",
+    seo: "https://images.unsplash.com/photo-1709281847802-9aef10b6d4bf?auto=format&fit=crop&w=1600&q=85",
+    software: "https://images.unsplash.com/photo-1781914476939-91a41b914899?auto=format&fit=crop&w=1600&q=85",
+    marketing: "https://images.unsplash.com/photo-1784729553968-07da5d7b7c99?auto=format&fit=crop&w=1600&q=85",
+    visibility: "https://images.unsplash.com/photo-1650526087824-163941841b52?auto=format&fit=crop&w=1600&q=85",
   };
   const blocks = list.map((s) => {
     const d = detail[s.id];

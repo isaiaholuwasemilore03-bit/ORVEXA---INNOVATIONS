@@ -5,18 +5,32 @@ import { pageHero } from "../lib/ui.mjs";
 const banner = `<div class="draft-banner"><strong>Draft template.</strong> This text is a starting point written for review. It has not been checked by a lawyer and must be reviewed and adapted to ORVEXA's legal entity, jurisdiction and actual data practices before the website goes live.</div>`;
 
 export function privacy(ctx) {
-  const { site } = ctx; const email = isSet(site.contact.email) ? esc(site.contact.email) : "[BUSINESS_EMAIL_TO_BE_ADDED]";
+  const { site } = ctx;
   const body = `${pageHero({ eyebrow: "Legal", crumb: "Privacy Policy", title: "Privacy Policy", mark: xMark() })}
-<section class="section on-light"><div class="container prose">${banner}
-<p>Last updated: [DATE_TO_BE_ADDED]</p>
-<h2>Who we are</h2><p>This website is operated by ${isSet(site.legalName) ? esc(site.legalName) : "[OFFICIAL_BUSINESS_NAME_TO_BE_CONFIRMED]"} (trading as ${esc(site.name)}). Contact: ${email}.</p>
-<h2>Information we collect</h2><ul><li>Details you submit through the project enquiry and careers forms: name, email address, company, phone number, country, service of interest, budget range, message and preferred contact method.</li><li>Basic technical information that web servers and hosting providers process to deliver the site, such as IP address and browser type.</li></ul>
-<h2>How we use it</h2><ul><li>To respond to your enquiry or expression of interest.</li><li>To prepare proposals and communicate about projects you ask us about.</li><li>To keep the website secure and working.</li></ul>
-<h2>Sharing</h2><p>We do not sell your personal information. Enquiries are delivered by email through a service provider that processes them on our behalf. [PROVIDER_NAMES_TO_BE_CONFIRMED]</p>
-<h2>Analytics and cookies</h2><p>This site does not set analytics or advertising cookies unless and until they are added and this policy is updated. [UPDATE_IF_ANALYTICS_ADDED]</p>
-<h2>Retention</h2><p>We keep enquiry details only as long as needed to respond and for reasonable business records. [RETENTION_PERIOD_TO_BE_CONFIRMED]</p>
-<h2>Your rights</h2><p>Depending on where you live, you may have rights to access, correct or delete your information. Contact us at ${email} to make a request.</p>
-<h2>Changes</h2><p>We may update this policy and will change the date above when we do.</p>
+<section class="section on-light"><div class="container prose">
+<p><strong>Last updated: 26 December 2026</strong></p>
+<h2>Who we are</h2>
+<p>This website is operated under the name ${esc(site.name)}.</p>
+<h2>Information we collect</h2>
+<ul>
+<li>Details you submit through the project enquiry and careers forms, including your name, email address, company, phone number, country, service of interest, budget range, message and preferred contact method.</li>
+<li>Basic technical information processed by website hosting and security services to deliver and protect the website, such as IP address and browser type.</li>
+</ul>
+<h2>How we use your information</h2>
+<ul>
+<li>To respond to your enquiry or expression of interest.</li>
+<li>To prepare proposals and communicate about projects you ask us about.</li>
+<li>To review careers enquiries and applications.</li>
+<li>To keep the website secure and working.</li>
+</ul>
+<h2>Sharing your information</h2>
+<p>We do not sell your personal information. Information submitted through website forms may be processed by service providers that help us operate the website and deliver enquiries. These include Cloudflare for website hosting, delivery and security, and Resend for email delivery.</p>
+<h2>Data retention</h2>
+<p>We keep enquiry and application details only for as long as reasonably necessary to respond, manage related communications and maintain reasonable business records. Information that is no longer needed will be deleted or securely disposed of where appropriate.</p>
+<h2>Your privacy rights</h2>
+<p>Depending on where you live and which privacy laws apply, you may have rights to request access to, correction of or deletion of your personal information. You may also have other rights under applicable data protection laws. You can contact us through the contact form on this website to make a privacy-related request.</p>
+<h2>Changes to this policy</h2>
+<p>We may update this Privacy Policy when our website, services or information-handling practices change. We will update the date at the top of this page when changes are made.</p>
 </div></section>`;
   return { path: "/privacy/", current: "", title: `Privacy Policy | ${site.name}`, description: "Privacy Policy for ORVEXA INNOVATIONS.", body };
 }
