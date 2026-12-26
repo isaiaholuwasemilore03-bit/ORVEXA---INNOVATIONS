@@ -6,7 +6,8 @@ export function teamPreview(ctx, { dark = true, heading = true } = {}) {
   const cards = ctx.team.members.map((m, i) => {
     const isFounder = Boolean(m.name);
     const initials = isFounder ? "AO" : String(i + 1).padStart(2, "0");
-    return `<li class="member team-card reveal"><div class="team-monogram" aria-hidden="true">${initials}</div><span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${isFounder ? esc(m.name) : esc(m.role)}</h3><span class="role">${isFounder ? "Founder" : "Specialist role"}</span>${isFounder ? `<p class="bio">${esc(m.bio)}</p>` : `<p class="bio">Team member details will be added when confirmed.</p>`}</li>`;
+    const portrait = isFounder ? `<div class="founder-portrait"><img src="/assets/images/team/akinpelumi-isaiah-founder.png" alt="Akinpelumi Isaiah .O, Founder of ORVEXA INNOVATIONS" loading="lazy" decoding="async"></div>` : `<div class="team-monogram" aria-hidden="true">${initials}</div>`;
+    return `<li class="member team-card reveal">${portrait}<span class="team-index">ORVEXA / ${String(i + 1).padStart(2, "0")}</span><h3>${isFounder ? esc(m.name) : esc(m.role)}</h3><span class="role">${isFounder ? "Founder" : "Specialist role"}</span>${isFounder ? `<p class="bio">${esc(m.bio)}</p>` : `<p class="bio">Team member details will be added when confirmed.</p>`}</li>`;
   }).join("");
   return `<ul class="team-grid team-grid-four">${cards}</ul>`;
 }
@@ -66,9 +67,10 @@ export default function home(ctx) {
   <div class="service-cards">${services.map((s) => `<a class="service-card reveal" href="/services/#${s.id}"><div class="pic"><img src="/assets/images/art/${art[s.id] || "architecture"}.webp" alt="" width="1200" height="900" loading="lazy" decoding="async"></div><div class="body"><span class="num">${s.number} / Capability</span><h3>${esc(s.title)}</h3><p>${esc(s.short)}</p><span class="more">Discover service <b>↗</b></span></div></a>`).join("")}</div>
 </div></section>
 
-<section class="section on-dark" aria-labelledby="work-title"><div class="container">
-  <div class="section-head row reveal"><div><span class="eyebrow">Selected work</span><h2 class="h2" id="work-title">Ideas made tangible.</h2><p class="lead">A look at projects and work in progress. We only describe confirmed work and supplied details.</p></div><a class="btn btn-ghost" href="/portfolio/">View the portfolio ${arrow}</a></div>
-  <div class="work-grid">${tiles}</div>
+<section class="section on-dark editorial-work" aria-labelledby="work-title"><div class="container">
+  <div class="section-head reveal"><span class="eyebrow">Selected work</span><h2 class="h2" id="work-title">A closer look at <span class="gold-text">what we create.</span></h2><p class="lead">Website design, development and digital experiences shaped around distinct business goals.</p></div>
+  <div class="editorial-projects">${featured.map((p, i) => `<article class="editorial-project reveal"><a class="editorial-project-visual" href="/portfolio/" aria-label="View ${esc(p.name || p.title)} project">${projectTile(p, portfolio.projects.indexOf(p), { span: "w-12", anchor: false })}</a><div class="editorial-project-copy"><span class="project-number">0${i + 1} / SELECTED PROJECT</span><span class="eyebrow">${esc(p.category || "Digital experience")}</span><h3>${esc(p.name || p.title)}</h3><p>${esc(p.summary || p.description || "A considered digital experience developed around the project's goals.")}</p><a class="btn btn-primary" href="/portfolio/">View Project ${arrow}</a></div></article>`).join("")}</div>
+  <a class="link-arrow" href="/portfolio/">Explore all selected work →</a>
 </div></section>
 
 <section class="section on-light" aria-labelledby="team-home-title"><div class="container"><div class="section-head row reveal"><div><span class="eyebrow">The people behind ORVEXA</span><h2 class="h2" id="team-home-title">A focused team. A shared standard.</h2><p class="lead">Meet the leadership and specialist roles behind our work.</p></div><a class="link-arrow" href="/about/#team">Meet the team →</a></div>${teamPreview(ctx)}</div></section>
@@ -77,6 +79,10 @@ export default function home(ctx) {
   <div class="section-head row reveal"><div><span class="eyebrow">A clear way forward</span><h2 class="h2" id="process-title">From first conversation to launch.</h2><p class="lead">A collaborative process that keeps the work focused and the next step clear.</p></div><a class="link-arrow" href="/process/">See how we work →</a></div>
   <ol class="steps reveal">${proc.slice(0,3).map((s) => `<li class="step"><span class="n">${s.number}</span><h3>${esc(s.title)}</h3><p>${esc(s.short)}</p></li>`).join("")}</ol>
 </div></section>
+
+<section class="section on-paper" aria-labelledby="why-title"><div class="container"><div class="section-head reveal"><span class="eyebrow">Why ORVEXA</span><h2 class="h2" id="why-title">Thoughtful work. <span class="gold-text">Built around your goals.</span></h2><p class="lead">A practical, collaborative approach that connects design decisions to the needs of your business.</p></div><div class="principles-grid"><article class="principle reveal"><span class="n">01 / CLARITY</span><h3>Purpose before decoration</h3><p>We start by understanding the problem, audience and outcome the work needs to support.</p></article><article class="principle reveal"><span class="n">02 / CRAFT</span><h3>Care in every detail</h3><p>We bring considered design and dependable implementation together across the experience.</p></article><article class="principle reveal"><span class="n">03 / PARTNERSHIP</span><h3>Built collaboratively</h3><p>Clear communication and shared decisions help keep each project moving in the right direction.</p></article></div></div></section>
+
+<section class="section on-dark global-home" aria-labelledby="global-home-title"><div class="container split middle"><div class="reveal"><span class="eyebrow">Global reach</span><h2 class="h2" id="global-home-title">Digital solutions without borders.</h2><p class="lead">We work remotely with businesses and teams across markets, bringing thoughtful digital services to each project.</p><a class="link-arrow" href="/global-reach/">Explore our global reach →</a></div><div class="global-mark reveal" aria-hidden="true"><span>ORVEXA</span><b>01—∞</b><small>CONNECTED BY IDEAS</small></div></div></section>
 
 <section class="studio-band on-dark"><div class="container studio-band-grid"><div class="studio-art reveal"><div class="studio-art-ring"></div><span>O</span><small>ORVEXA INNOVATIONS</small></div><div class="reveal"><span class="eyebrow">A partner in progress</span><h2 class="h2">Creative thinking. Practical technology. Clear direction.</h2><p class="lead">We believe the strongest digital work starts with understanding the people and business behind it. Our approach is collaborative, thoughtful and grounded in your goals.</p><a class="link-arrow" href="/about/">More about our approach →</a></div></div></section>
 

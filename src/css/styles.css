@@ -817,3 +817,41 @@ body{font-size:1rem;line-height:1.72;background:#f7f6f3}
 .global-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.global-steps article{padding:1.5rem;border-top:1px solid var(--gold)}.global-steps b{color:#94713a;font-size:.75rem;letter-spacing:.15em}.global-steps h3{margin:.7rem 0}.global-steps p{font-size:.9rem;color:var(--grey-text-light)}
 @media(max-width:850px){.service-feature,.global-grid{grid-template-columns:1fr}.service-pic{min-height:240px}.service-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.global-steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.service-detail-grid,.team-grid-four,.global-steps{grid-template-columns:1fr!important}.team-card{min-height:0}.security-announce{font-size:.66rem}.global-globe{min-height:300px}}
+
+/* ORVEXA refinement: editorial home, founder portrait and compact typography */
+.display { font-size: clamp(2.25rem, 5.2vw, 4.8rem); }
+.h1 { font-size: clamp(2.1rem, 4.4vw, 3.9rem); }
+.h2 { font-size: clamp(1.7rem, 3vw, 2.65rem); line-height: 1.14; }
+.hero h1 { font-size: clamp(2.35rem, 4.6vw, 4.35rem); }
+.announce { background: #080809; color: var(--white); }
+.announce-item::after { color: var(--gold); }
+@media (max-width: 640px) {
+  .announce { height: 2.4rem; min-height: 2.4rem; padding: 0; }
+  .announce-viewport { mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
+  .announce-track { animation: marquee 38s linear infinite; width: max-content; flex-wrap: nowrap; justify-content: flex-start; }
+  .announce-group { flex-wrap: nowrap; justify-content: flex-start; }
+  .announce-group[aria-hidden="true"] { display: flex; }
+  .announce-toggle { display: grid; }
+  .announce-item:last-child::after { display: inline-flex; }
+}
+.editorial-work .section-head { max-width: 54rem; margin-bottom: 3.5rem; }
+.editorial-projects { display: grid; gap: clamp(3.5rem, 7vw, 6rem); margin-bottom: 2.5rem; }
+.editorial-project { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(230px, .75fr); align-items: center; gap: clamp(1.5rem, 4vw, 4rem); }
+.editorial-project-visual { min-width: 0; display: block; text-decoration: none; }
+.editorial-project-visual .work-meta { display: none; }
+.editorial-project-copy .project-number { display: block; color: var(--gold); font: 500 .65rem var(--font-head); letter-spacing: .17em; margin-bottom: 1.5rem; }
+.editorial-project-copy .eyebrow { margin-bottom: .8rem; }
+.editorial-project-copy h3 { font-size: clamp(1.55rem, 2.4vw, 2.25rem); line-height: 1.15; }
+.editorial-project-copy p { color: var(--silver-dim); font-size: .98rem; max-width: 34rem; }
+.editorial-project-copy .btn { margin-top: .8rem; }
+.founder-portrait { aspect-ratio: 4 / 5; overflow: hidden; background: #050505; border: 1px solid rgba(201,164,92,.35); }
+.founder-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1); }
+.team-grid-four { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.team-grid-four .member:first-child { grid-column: span 2; max-width: 440px; }
+.global-mark { min-height: 270px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid var(--line-dark); background: radial-gradient(circle at center, rgba(201,164,92,.12), transparent 62%); color: var(--gold); }
+.global-mark span { font: 300 clamp(2.5rem, 6vw, 5rem) var(--font-head); letter-spacing: .08em; }
+.global-mark b { font: 400 1rem var(--font-head); letter-spacing: .2em; }
+.global-mark small { margin-top: 1rem; color: var(--silver-dim); font: .6rem var(--font-head); letter-spacing: .22em; }
+.principles-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.5rem; }
+@media (max-width: 760px) { .editorial-project { grid-template-columns: 1fr; } .editorial-project-copy { padding-inline: .2rem; } .principles-grid { grid-template-columns: 1fr; } .team-grid-four { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .team-grid-four { grid-template-columns: 1fr; } .team-grid-four .member:first-child { grid-column: auto; } }
