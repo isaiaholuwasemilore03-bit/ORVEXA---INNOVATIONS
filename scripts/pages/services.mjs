@@ -36,13 +36,14 @@ export default function services(ctx) {
       delivery: ["Review existing listings", "Confirm business details and eligibility", "Update profiles and key information", "Check consistency and maintain"],
     },
   };
-  // Unsplash-hosted photographs (free Unsplash License), chosen to avoid people, faces and hands.
+  // Real photographs from Unsplash, each listed as free under the Unsplash License.
+  // These photos show objects/screens only; no people, faces or hands are intended.
   const servicePhotos = {
-    ecommerce: "https://images.unsplash.com/photo-1792490681728-b65dc6f10ea1?auto=format&fit=crop&w=1600&q=85",
-    seo: "https://images.unsplash.com/photo-1709281847802-9aef10b6d4bf?auto=format&fit=crop&w=1600&q=85",
-    software: "https://images.unsplash.com/photo-1781914476939-91a41b914899?auto=format&fit=crop&w=1600&q=85",
-    marketing: "https://images.unsplash.com/photo-1784729553968-07da5d7b7c99?auto=format&fit=crop&w=1600&q=85",
-    visibility: "https://images.unsplash.com/photo-1650526087824-163941841b52?auto=format&fit=crop&w=1600&q=85",
+    ecommerce: "https://images.unsplash.com/photo-1769355104335-acef3aa4c9b6?auto=format&fit=crop&w=1600&q=85", // packaging boxes / warehouse
+    seo: "https://images.unsplash.com/photo-1516383274235-5f42d6c6426d?auto=format&fit=crop&w=1600&q=85", // website analytics graph
+    software: "https://images.unsplash.com/photo-1675495277087-10598bf7bcd1?auto=format&fit=crop&w=1600&q=85", // laptop displaying code
+    marketing: "https://images.unsplash.com/photo-1686061594183-8c864f508b00?auto=format&fit=crop&w=1600&q=85", // digital marketing analytics screen
+    visibility: "https://images.unsplash.com/photo-1661226829497-54e210957b46?auto=format&fit=crop&w=1600&q=85", // computer/online visibility workspace
   };
   const blocks = list.map((s) => {
     const d = detail[s.id];

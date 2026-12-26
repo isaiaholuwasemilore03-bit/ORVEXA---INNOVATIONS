@@ -21,3 +21,13 @@ The five service photographs are loaded from Unsplash image CDN URLs and are sta
 - Business visibility / world map: Leandro Barreto, Unsplash photo `nomAp6_KVXU` (https://unsplash.com/photos/a-map-of-the-world-with-pins-on-it-nomAp6_KVXU).
 
 The source pages identify these images as free to use under the Unsplash License. Images are served from images.unsplash.com rather than stored as local binary files in this package.
+
+
+## Service photographs
+The Services page uses five photographs hosted by Unsplash and identified as free under the Unsplash License at the time of selection.
+- E-commerce packaging / warehouse: https://unsplash.com/photos/cardboard-boxes-and-packaging-supplies-in-a-warehouse-RVP3wAw9gJY
+- SEO analytics graph: https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-a-graph-on-it-qfp4-Ud6Fyg
+- Software development code laptop: https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-uL1TI7xyLHQ
+- Digital marketing analytics screen: https://unsplash.com/photos/a-close-up-of-a-computer-screen-with-a-blurry-background-oMe_FjZnHGU
+- Business visibility computer screen: https://unsplash.com/photos/a-computer-monitor-on-a-desk-yNPCydW-aPI
+These are illustrative stock photographs, not images of ORVEXA client work or premises.
