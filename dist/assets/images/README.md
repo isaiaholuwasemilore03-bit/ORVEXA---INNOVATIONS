@@ -12,5 +12,5 @@ Subfolders: `team/` (real team photos, with consent) and `testimonials/` (client
 ## Licensing rules for this project
 - Unsplash and Pexels licences allow free commercial use without attribution, but check each photo's page at download time and keep a note of the URL in `LICENSES.md`.
 - Do not use photos with recognisable people or brands unless the licence page allows it for commercial use.
-- Never present a stock photo as ORVEXA's real office, team, client or project.
+- Never present a stock photo as MERQVANT's real office, team, client or project.
 - Do not use photos of real people as "team members". Team photos must be of real team members who agreed.

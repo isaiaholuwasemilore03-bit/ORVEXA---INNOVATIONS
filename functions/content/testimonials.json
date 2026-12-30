@@ -1,0 +1,65 @@
+{
+  "_help": "Add only genuine, client-approved reviews. Set \"sample\": false on real entries. While any entry has \"sample\": true it is shown with a visible SAMPLE label. Delete the sample entries before launch.",
+  "items": [
+    {
+      "sample": false,
+      "quote": "Working with MERQVANT INNOVATION was a great experience. Their team understood our vision and transformed it into a professional, modern, and visually appealing website. We particularly appreciated their attention to detail, creativity, and commitment to delivering quality work. We are very pleased with the final design and would recommend MERQVANT INNOVATION to businesses looking to improve their online presence.",
+      "name": "Christian Forstner",
+      "role": "Client",
+      "company": "EDEN Derma",
+      "project": "EDEN Derma website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "MERQVANT INNOVATION did an excellent job designing our website. They created a professional online platform that reflects our business identity and makes it easier for visitors to understand our services. Communication throughout the process was smooth, and the final result exceeded our expectations. We are very happy with their work!",
+      "name": "Jeff Lamoureaux",
+      "role": "Client",
+      "company": "CIXE Investigations",
+      "project": "CIXE Investigations website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "We are delighted with the website design delivered by MERQVANT INNOVATION. Their creativity, professionalism, and understanding of our business needs made the entire experience enjoyable. The website has a clean, modern appearance and presents our services beautifully. We appreciate their dedication and would gladly recommend their website design services.",
+      "name": "Linda Miller",
+      "role": "Client",
+      "company": "Audient Group",
+      "project": "Audient Group website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "MERQVANT INNOVATION provided an impressive website design experience. They took the time to understand what we wanted and delivered a website that looks professional, functions smoothly, and represents our business effectively. We are satisfied with the outcome and appreciate the effort and expertise they brought to the project.",
+      "name": "Mark Rose",
+      "role": "Client",
+      "company": "Certa Solutions",
+      "project": "Certa Solutions website",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "Working with MERQVANT INNOVATION was an excellent experience. I wanted a website that would give my business a strong and professional online presence, and they delivered exactly what I had envisioned. Their creativity, attention to detail, and commitment to quality really impressed me. The finished website looks modern, attractive, and easy to navigate. I'm very pleased with the results and would recommend MERQVANT INNOVATION to anyone looking for professional website design services.",
+      "name": "David Fredric",
+      "role": "Website Design Client",
+      "company": "",
+      "project": "",
+      "photo": "",
+      "logo": ""
+    },
+    {
+      "sample": false,
+      "quote": "I'm incredibly pleased with the website MERQVANT INNOVATION created for me. From the initial ideas to the final design, the experience was smooth and professional. They understood my vision and turned it into a beautiful, user-friendly website that represents my brand perfectly. I especially appreciate their creativity, patience, and dedication to making sure everything looked right. I highly recommend MERQVANT INNOVATION to anyone who wants a quality website.",
+      "name": "Jessica",
+      "role": "Website Design Client",
+      "company": "",
+      "project": "",
+      "photo": "",
+      "logo": ""
+    }
+  ]
+}
