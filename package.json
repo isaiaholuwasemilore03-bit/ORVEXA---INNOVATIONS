@@ -1,8 +1,8 @@
 {
-  "name": "orvexa-innovations-website",
+  "name": "merqvant-innovations-website",
   "version": "1.1.0",
   "private": true,
-  "description": "ORVEXA INNOVATIONS website \u2014 Building What's Next.",
+  "description": "MERQVANT INNOVATION website \u2014 Building What's Next.",
   "type": "module",
   "engines": {
     "node": ">=20.9"

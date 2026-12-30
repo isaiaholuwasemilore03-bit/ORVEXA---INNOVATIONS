@@ -1,4 +1,4 @@
-/* ORVEXA INNOVATIONS — site behaviour. No dependencies. */
+/* MERQVANT INNOVATION — site behaviour. No dependencies. */
 (function () {
   "use strict";
   var doc = document.documentElement;

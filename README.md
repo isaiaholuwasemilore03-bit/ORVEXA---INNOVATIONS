@@ -1,4 +1,4 @@
-# ORVEXA INNOVATIONS — Website
+# MERQVANT INNOVATION — Website
 
 *Building What's Next.*
 
@@ -21,7 +21,7 @@ The contact form does not send email until `RESEND_API_KEY`, `CONTACT_TO_EMAIL`,
 
 ---
 
-# ORVEXA INNOVATIONS — Website
+# MERQVANT INNOVATION — Website
 
 *Building What's Next.*
 
@@ -59,16 +59,16 @@ After editing anything in `content/`, `src/` or `scripts/`, run `npm start` agai
 ## 2. Upload to GitHub (step by step)
 
 1. Create a free account at <https://github.com> and sign in.
-2. Click **+ → New repository**. Name it `orvexa-website`, choose **Private**, and **do not** tick "Add a README". Click **Create repository**.
+2. Click **+ → New repository**. Name it `merqvant-website`, choose **Private**, and **do not** tick "Add a README". Click **Create repository**.
 3. Install Git from <https://git-scm.com> if you don't have it.
-4. Unzip the project. Open a terminal in the unzipped `orvexa-innovations` folder and run (replace `YOUR-USERNAME`):
+4. Unzip the project. Open a terminal in the unzipped `merqvant-innovations` folder and run (replace `YOUR-USERNAME`):
 
 ```bash
 git init
 git add .
-git commit -m "Initial ORVEXA website"
+git commit -m "Initial MERQVANT website"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/orvexa-website.git
+git remote add origin https://github.com/YOUR-USERNAME/merqvant-website.git
 git push -u origin main
 ```
 
@@ -83,9 +83,9 @@ git push -u origin main
 No custom domain is needed.
 
 1. Go to <https://vercel.com/signup> and choose **Continue with GitHub**.
-2. Click **Add New… → Project**, find `orvexa-website`, click **Import**. (If it's missing, click *Adjust GitHub App Permissions* and grant access to that repository.)
+2. Click **Add New… → Project**, find `merqvant-website`, click **Import**. (If it's missing, click *Adjust GitHub App Permissions* and grant access to that repository.)
 3. Leave the settings as they are. `vercel.json` already sets the build command (`npm run build`) and output directory (`dist`). If Vercel shows "Framework Preset", choose **Other**.
-4. Click **Deploy**. After about a minute you get an address like **`https://orvexa-website.vercel.app`**.
+4. Click **Deploy**. After about a minute you get an address like **`https://merqvant-website.vercel.app`**.
 5. Open it and inspect every page.
 
 Every future `git push` to `main` redeploys automatically. Pushes to other branches get their own private preview URLs.
@@ -103,7 +103,7 @@ Until you do this the forms **will not send anything**. They validate, then show
 |---|---|
 | `RESEND_API_KEY` | your key |
 | `CONTACT_TO_EMAIL` | where enquiries should arrive |
-| `CONTACT_FROM_EMAIL` | e.g. `ORVEXA Website <hello@yourdomain.com>` |
+| `CONTACT_FROM_EMAIL` | e.g. `MERQVANT Website <hello@yourdomain.com>` |
 
 3. **Deployments → ⋯ → Redeploy.**
 
@@ -118,7 +118,7 @@ Resend only lets you send from a domain you've verified (Resend → Domains). Fo
 Use this **instead of** Vercel, or as an alternative. You get a free `https://<project>.pages.dev` address, so no domain is needed for the preview.
 
 1. Upload the project to GitHub (section 2).
-2. Sign in at <https://dash.cloudflare.com> (free account) → **Workers & Pages → Create → Pages → Connect to Git**, authorise GitHub and pick `orvexa-website`.
+2. Sign in at <https://dash.cloudflare.com> (free account) → **Workers & Pages → Create → Pages → Connect to Git**, authorise GitHub and pick `merqvant-website`.
 3. Build settings:
    - **Framework preset:** None
    - **Build command:** `npm run build`
@@ -238,7 +238,7 @@ Contact enquiries are currently delivered by email (see above), not stored. A st
 ## 8. Project structure
 
 ```
-orvexa-innovations/
+merqvant-innovations/
 ├─ api/contact.js          Vercel function (thin wrapper)
 ├─ functions/api/contact.js Cloudflare Pages Function (thin wrapper)
 ├─ lib/contact-core.js     Shared form logic: validates + emails submissions

@@ -1,0 +1,7 @@
+MERQVANT INNOVATION website update
+- Updated brand wording throughout source and built site files.
+- Replaced full logo image assets with the supplied MERQVANT INNOVATION logo.
+- Replaced e-commerce, SEO/AI, app/software and digital marketing service images with the supplied images.
+- Kept the existing web design service image as the fifth service image.
+- Added David Fredric and Jessica reviews to editable testimonials and the built homepage.
+- Preserved the existing site layout, styles and colour palette.

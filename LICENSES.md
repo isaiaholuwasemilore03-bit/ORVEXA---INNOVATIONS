@@ -4,7 +4,7 @@
 |---|---|---|
 | Sora variable font | https://fonts.google.com/specimen/Sora via `@fontsource-variable/sora` | SIL Open Font License 1.1 |
 | Manrope variable font | https://fonts.google.com/specimen/Manrope via `@fontsource-variable/manrope` | SIL Open Font License 1.1 |
-| ORVEXA logo | Supplied by the client | Client-owned |
+| MERQVANT logo | Supplied by the client | Client-owned |
 | Hero artwork, X mark, project wireframes, icons | Drawn in code for this project (`scripts/lib/art.mjs`, `scripts/lib/ui.mjs`) | Original work |
 
 No stock photographs are included yet. When you add any, record each one here (photographer, URL, licence).
@@ -12,7 +12,7 @@ No stock photographs are included yet. When you add any, record each one here (p
 
 ## Service photography
 
-The five service photographs are loaded from Unsplash image CDN URLs and are stated on their Unsplash source pages as free to use under the Unsplash License. They are used for the ORVEXA service sections only; Web Design retains its existing local image.
+The five service photographs are loaded from Unsplash image CDN URLs and are stated on their Unsplash source pages as free to use under the Unsplash License. They are used for the MERQVANT service sections only; Web Design retains its existing local image.
 
 - E-commerce packaging: Heng Chiu, Unsplash photo `HU6HVMsr4N4` (https://unsplash.com/photos/cardboard-shipping-boxes-with-fragile-label-HU6HVMsr4N4).
 - SEO workspace: Lukas Müller, Unsplash photo `Q4iYWsWbR90` (https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-desk-Q4iYWsWbR90).

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ORVEXA INNOVATIONS — design system
+   MERQVANT INNOVATION — design system
    Concept: "Trajectory". Two paths cross (the X) and one line breaks away.
    Deep black, warm white, graphite and silver. A single fine gold line,
    taken from the logo, is used sparingly as the "next" direction.
@@ -702,8 +702,8 @@ html.js .reveal { transition-duration:.7s; }
 
 
 /* =====================================================================
-   ORVEXA editorial redesign — cohesive layouts across every page
-   Inspired by high-end digital studio composition; original ORVEXA brand.
+   MERQVANT editorial redesign — cohesive layouts across every page
+   Inspired by high-end digital studio composition; original MERQVANT brand.
    ===================================================================== */
 :root{--gold:#c7a15a;--gold-hi:#e6c987;--gold-grad:linear-gradient(115deg,#a97d36 0%,#f0d99b 48%,#b88b45 100%);--max:1320px;--section:clamp(4.5rem,8vw,7.5rem);--radius:3px}
 body{font-size:1rem;line-height:1.72;background:#f7f6f3}
@@ -779,7 +779,7 @@ body{font-size:1rem;line-height:1.72;background:#f7f6f3}
 @media(prefers-reduced-motion:reduce){.hero-bg img,.service-card img{animation:none;transition:none}}
 
 
-/* ORVEXA service, team and global reach refinements */
+/* MERQVANT service, team and global reach refinements */
 .security-announce{background:#07152d;color:#fff;border:0;min-height:42px;padding:.55rem 1rem;font-size:.72rem;letter-spacing:.015em}
 .security-announce .announce-item{white-space:normal;line-height:1.45;max-width:100%;}
 .security-announce .announce-item::before{content:"SECURITY NOTICE";font-weight:800;letter-spacing:.12em;color:#8fc5ff;margin-right:.8rem}
@@ -818,7 +818,7 @@ body{font-size:1rem;line-height:1.72;background:#f7f6f3}
 @media(max-width:850px){.service-feature,.global-grid{grid-template-columns:1fr}.service-pic{min-height:240px}.service-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.global-steps{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.service-detail-grid,.team-grid-four,.global-steps{grid-template-columns:1fr!important}.team-card{min-height:0}.security-announce{font-size:.66rem}.global-globe{min-height:300px}}
 
-/* ORVEXA refinement: editorial home, founder portrait and compact typography */
+/* MERQVANT refinement: editorial home, founder portrait and compact typography */
 .display { font-size: clamp(2.25rem, 5.2vw, 4.8rem); }
 .h1 { font-size: clamp(2.1rem, 4.4vw, 3.9rem); }
 .h2 { font-size: clamp(1.7rem, 3vw, 2.65rem); line-height: 1.14; }
@@ -856,7 +856,7 @@ body{font-size:1rem;line-height:1.72;background:#f7f6f3}
 @media (max-width: 760px) { .editorial-project { grid-template-columns: 1fr; } .editorial-project-copy { padding-inline: .2rem; } .principles-grid { grid-template-columns: 1fr; } .team-grid-four { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .team-grid-four { grid-template-columns: 1fr; } .team-grid-four .member:first-child { grid-column: auto; } }
 
-/* Final ORVEXA presentation refinements */
+/* Final MERQVANT presentation refinements */
 .security-announce{background:#080809;color:#f4f1e9;border:0;height:2.45rem;min-height:2.45rem;padding:0 .75rem;font-size:.67rem;letter-spacing:.09em}
 .security-announce .announce-viewport{mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
 .security-announce .announce-track{display:flex;width:max-content;flex-wrap:nowrap;animation:marquee 42s linear infinite;justify-content:flex-start}

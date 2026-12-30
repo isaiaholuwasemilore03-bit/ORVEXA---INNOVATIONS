@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker entry for ORVEXA's static site and contact endpoint.
+ * Cloudflare Worker entry for MERQVANT's static site and contact endpoint.
  * The contact form remains inactive until the three Resend variables are
  * configured in Cloudflare Settings → Variables and Secrets.
  */

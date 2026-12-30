@@ -1,5 +1,5 @@
 {
-  "_help": "Editable image slots. To use a photograph, save it in src/assets/images/ and set \"src\" to its file name (for example \"about-story.jpg\"), then write an honest, descriptive \"alt\". Run `npm run optimize-images` to generate responsive WebP versions. While \"src\" is empty, an on-brand placeholder is shown. Never present stock photos as ORVEXA's real office or team.",
+  "_help": "Editable image slots. To use a photograph, save it in src/assets/images/ and set \"src\" to its file name (for example \"about-story.jpg\"), then write an honest, descriptive \"alt\". Run `npm run optimize-images` to generate responsive WebP versions. While \"src\" is empty, an on-brand placeholder is shown. Never present stock photos as MERQVANT's real office or team.",
   "slots": {
     "home-intro": {
       "src": "art/home-intro.webp",
