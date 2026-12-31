@@ -1,0 +1,3 @@
+MERQVANT branding refresh
+
+Updated logo asset references and added correctly named MERQVANT logo files in both src/assets/logo and dist/assets/logo. The supplied MERQVANT logo artwork is used for the header symbol and footer/full logo. Website text content already identifies the brand as MERQVANT INNOVATION.
