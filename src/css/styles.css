@@ -192,7 +192,7 @@ a { -webkit-tap-highlight-color: transparent; }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.6rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; flex: none; }
-.brand img { width: 2.9rem; height: auto; }
+.brand img { width: 7.4rem; height: 3.25rem; object-fit: contain; object-position: left center; }
 .brand-text { font-family: var(--font-head); line-height: 1.15; }
 .brand-text strong { display: block; font-weight: 500; font-size: 1.02rem; letter-spacing: 0.22em; }
 .brand-text span { display: block; font-size: 0.55rem; letter-spacing: 0.5em; color: var(--silver-dim); margin-top: 0.15rem; }
@@ -583,7 +583,7 @@ body.menu-open { overflow: hidden; }
 .footer-grid { display: grid; gap: 3rem 2rem; grid-template-columns: 1fr; padding-bottom: clamp(3rem, 6vw, 5rem); }
 @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.6fr 1fr 1fr; } }
 @media (min-width: 1100px) { .footer-grid { grid-template-columns: 1.7fr 1fr 1.1fr 1.3fr; } }
-.footer-logo { width: min(100%, 300px); margin-bottom: 1.4rem; }
+.footer-logo { width: min(100%, 300px); height: auto; object-fit: contain; margin-bottom: 1.4rem; }
 .footer-about { max-width: 30rem; color: var(--silver-dim); font-size: 0.98rem; }
 .site-footer h2 { font-family: var(--font-head); font-size: 0.7rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--white); margin-bottom: 1.3rem; font-weight: 500; }
 .site-footer li { margin-bottom: 0.65rem; }
